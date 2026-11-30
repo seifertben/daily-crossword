@@ -1,0 +1,697 @@
+{
+  "date": "2026-11-30",
+  "width": 10,
+  "height": 10,
+  "grid": [
+    [
+      {
+        "solution": "B",
+        "number": 1
+      },
+      {
+        "solution": "F",
+        "number": 2
+      },
+      {
+        "solution": "F",
+        "number": 3
+      },
+      {
+        "solution": "S",
+        "number": 4
+      },
+      null,
+      {
+        "solution": "J",
+        "number": 5
+      },
+      {
+        "solution": "A",
+        "number": 6
+      },
+      {
+        "solution": "I",
+        "number": 7
+      },
+      {
+        "solution": "H",
+        "number": 8
+      },
+      {
+        "solution": "O",
+        "number": 9
+      }
+    ],
+    [
+      {
+        "solution": "M",
+        "number": 10
+      },
+      {
+        "solution": "A"
+      },
+      {
+        "solution": "T"
+      },
+      {
+        "solution": "H"
+      },
+      null,
+      {
+        "solution": "O",
+        "number": 11
+      },
+      {
+        "solution": "L"
+      },
+      {
+        "solution": "D"
+      },
+      {
+        "solution": "E"
+      },
+      {
+        "solution": "R"
+      }
+    ],
+    [
+      {
+        "solution": "I",
+        "number": 12
+      },
+      {
+        "solution": "S"
+      },
+      {
+        "solution": "E"
+      },
+      {
+        "solution": "E"
+      },
+      null,
+      {
+        "solution": "B",
+        "number": 13
+      },
+      {
+        "solution": "L"
+      },
+      {
+        "solution": "E"
+      },
+      {
+        "solution": "N"
+      },
+      {
+        "solution": "D"
+      }
+    ],
+    [
+      {
+        "solution": "N",
+        "number": 14
+      },
+      {
+        "solution": "O"
+      },
+      {
+        "solution": "N"
+      },
+      {
+        "solution": "E"
+      },
+      {
+        "solution": "W",
+        "number": 15
+      },
+      {
+        "solution": "S"
+      },
+      null,
+      {
+        "solution": "A",
+        "number": 16
+      },
+      {
+        "solution": "C"
+      },
+      {
+        "solution": "E"
+      }
+    ],
+    [
+      null,
+      null,
+      null,
+      {
+        "solution": "S",
+        "number": 17
+      },
+      {
+        "solution": "W"
+      },
+      {
+        "solution": "I"
+      },
+      {
+        "solution": "L",
+        "number": 18
+      },
+      {
+        "solution": "L"
+      },
+      {
+        "solution": "E"
+      },
+      {
+        "solution": "R"
+      }
+    ],
+    [
+      {
+        "solution": "E",
+        "number": 19
+      },
+      {
+        "solution": "B",
+        "number": 20
+      },
+      {
+        "solution": "W",
+        "number": 21
+      },
+      {
+        "solution": "H"
+      },
+      {
+        "solution": "I"
+      },
+      {
+        "solution": "T"
+      },
+      {
+        "solution": "E"
+      },
+      null,
+      null,
+      null
+    ],
+    [
+      {
+        "solution": "F",
+        "number": 22
+      },
+      {
+        "solution": "Y"
+      },
+      {
+        "solution": "I"
+      },
+      null,
+      {
+        "solution": "V",
+        "number": 23
+      },
+      {
+        "solution": "E"
+      },
+      {
+        "solution": "T"
+      },
+      {
+        "solution": "S",
+        "number": 24
+      },
+      {
+        "solution": "C",
+        "number": 25
+      },
+      {
+        "solution": "I",
+        "number": 26
+      }
+    ],
+    [
+      {
+        "solution": "F",
+        "number": 27
+      },
+      {
+        "solution": "R"
+      },
+      {
+        "solution": "I"
+      },
+      {
+        "solution": "S",
+        "number": 28
+      },
+      {
+        "solution": "E"
+      },
+      null,
+      {
+        "solution": "S",
+        "number": 29
+      },
+      {
+        "solution": "P"
+      },
+      {
+        "solution": "U"
+      },
+      {
+        "solution": "N"
+      }
+    ],
+    [
+      {
+        "solution": "I",
+        "number": 30
+      },
+      {
+        "solution": "N"
+      },
+      {
+        "solution": "U"
+      },
+      {
+        "solution": "I"
+      },
+      {
+        "solution": "T"
+      },
+      null,
+      {
+        "solution": "D",
+        "number": 31
+      },
+      {
+        "solution": "A"
+      },
+      {
+        "solution": "R"
+      },
+      {
+        "solution": "K"
+      }
+    ],
+    [
+      {
+        "solution": "N",
+        "number": 32
+      },
+      {
+        "solution": "E"
+      },
+      {
+        "solution": "S"
+      },
+      {
+        "solution": "T"
+      },
+      {
+        "solution": "S"
+      },
+      null,
+      {
+        "solution": "O",
+        "number": 33
+      },
+      {
+        "solution": "N"
+      },
+      {
+        "solution": "E"
+      },
+      {
+        "solution": "S"
+      }
+    ]
+  ],
+  "across": [
+    {
+      "number": 1,
+      "clue": "Inseparable pals, in text speak",
+      "answer": "BFFS",
+      "direction": "across",
+      "row": 0,
+      "col": 0,
+      "length": 4,
+      "themed": false
+    },
+    {
+      "number": 5,
+      "clue": "Oscar-winning song from \"Slumdog Millionaire\"",
+      "answer": "JAIHO",
+      "direction": "across",
+      "row": 0,
+      "col": 5,
+      "length": 5,
+      "themed": false
+    },
+    {
+      "number": 10,
+      "clue": "Subject where you might find Pi",
+      "answer": "MATH",
+      "direction": "across",
+      "row": 1,
+      "col": 0,
+      "length": 4,
+      "themed": false
+    },
+    {
+      "number": 11,
+      "clue": "Having more birthdays under one's belt",
+      "answer": "OLDER",
+      "direction": "across",
+      "row": 1,
+      "col": 5,
+      "length": 5,
+      "themed": false
+    },
+    {
+      "number": 12,
+      "clue": "\"Ah, that makes sense now!\"",
+      "answer": "ISEE",
+      "direction": "across",
+      "row": 2,
+      "col": 0,
+      "length": 4,
+      "themed": false
+    },
+    {
+      "number": 13,
+      "clue": "Combine smoothie ingredients seamlessly",
+      "answer": "BLEND",
+      "direction": "across",
+      "row": 2,
+      "col": 5,
+      "length": 5,
+      "themed": false
+    },
+    {
+      "number": 14,
+      "clue": "Part of an optimistic saying about good tidings",
+      "answer": "NONEWS",
+      "direction": "across",
+      "row": 3,
+      "col": 0,
+      "length": 6,
+      "themed": false
+    },
+    {
+      "number": 16,
+      "clue": "Serve that the receiver can't touch",
+      "answer": "ACE",
+      "direction": "across",
+      "row": 3,
+      "col": 7,
+      "length": 3,
+      "themed": false
+    },
+    {
+      "number": 17,
+      "clue": "Person gulping down cheap beer at a party",
+      "answer": "SWILLER",
+      "direction": "across",
+      "row": 4,
+      "col": 3,
+      "length": 7,
+      "themed": false
+    },
+    {
+      "number": 19,
+      "clue": "Author who gave us Wilbur and Charlotte",
+      "answer": "EBWHITE",
+      "direction": "across",
+      "row": 5,
+      "col": 0,
+      "length": 7,
+      "themed": false
+    },
+    {
+      "number": 22,
+      "clue": "Heads-up in a memo",
+      "answer": "FYI",
+      "direction": "across",
+      "row": 6,
+      "col": 0,
+      "length": 3,
+      "themed": false
+    },
+    {
+      "number": 23,
+      "clue": "Field of study for future animal doctors, briefly",
+      "answer": "VETSCI",
+      "direction": "across",
+      "row": 6,
+      "col": 4,
+      "length": 6,
+      "themed": false
+    },
+    {
+      "number": 27,
+      "clue": "Bichon ___ (curly-haired dog breed)",
+      "answer": "FRISE",
+      "direction": "across",
+      "row": 7,
+      "col": 0,
+      "length": 5,
+      "themed": false
+    },
+    {
+      "number": 29,
+      "clue": "Whirled around like a top",
+      "answer": "SPUN",
+      "direction": "across",
+      "row": 7,
+      "col": 6,
+      "length": 4,
+      "themed": false
+    },
+    {
+      "number": 30,
+      "clue": "Indigenous people of the Arctic region",
+      "answer": "INUIT",
+      "direction": "across",
+      "row": 8,
+      "col": 0,
+      "length": 5,
+      "themed": false
+    },
+    {
+      "number": 31,
+      "clue": "Like a movie theater right as the feature starts",
+      "answer": "DARK",
+      "direction": "across",
+      "row": 8,
+      "col": 6,
+      "length": 4,
+      "themed": false
+    },
+    {
+      "number": 32,
+      "clue": "Cozy homes constructed from twigs and leaves",
+      "answer": "NESTS",
+      "direction": "across",
+      "row": 9,
+      "col": 0,
+      "length": 5,
+      "themed": false
+    },
+    {
+      "number": 33,
+      "clue": "Bills featuring George Washington",
+      "answer": "ONES",
+      "direction": "across",
+      "row": 9,
+      "col": 6,
+      "length": 4,
+      "themed": false
+    }
+  ],
+  "down": [
+    {
+      "number": 1,
+      "clue": "Key signature with two sharps, briefly",
+      "answer": "BMIN",
+      "direction": "down",
+      "row": 0,
+      "col": 0,
+      "length": 4,
+      "themed": false
+    },
+    {
+      "number": 2,
+      "clue": "Burkina ___ (West African nation)",
+      "answer": "FASO",
+      "direction": "down",
+      "row": 0,
+      "col": 1,
+      "length": 4,
+      "themed": false
+    },
+    {
+      "number": 3,
+      "clue": "Standard size of a commercial printer paper, for short",
+      "answer": "FTEN",
+      "direction": "down",
+      "row": 0,
+      "col": 2,
+      "length": 4,
+      "themed": false
+    },
+    {
+      "number": 4,
+      "clue": "\"Give me a break!\"",
+      "answer": "SHEESH",
+      "direction": "down",
+      "row": 0,
+      "col": 3,
+      "length": 6,
+      "themed": false
+    },
+    {
+      "number": 5,
+      "clue": "Hard-hat area for hard workers",
+      "answer": "JOBSITE",
+      "direction": "down",
+      "row": 0,
+      "col": 5,
+      "length": 7,
+      "themed": false
+    },
+    {
+      "number": 6,
+      "clue": "The whole shebang",
+      "answer": "ALL",
+      "direction": "down",
+      "row": 0,
+      "col": 6,
+      "length": 3,
+      "themed": false
+    },
+    {
+      "number": 7,
+      "clue": "Pertaining to a perfect scenario",
+      "answer": "IDEAL",
+      "direction": "down",
+      "row": 0,
+      "col": 7,
+      "length": 5,
+      "themed": false
+    },
+    {
+      "number": 8,
+      "clue": "\"Away from here,\" to Shakespeare",
+      "answer": "HENCE",
+      "direction": "down",
+      "row": 0,
+      "col": 8,
+      "length": 5,
+      "themed": false
+    },
+    {
+      "number": 9,
+      "clue": "What you place at a restaurant table",
+      "answer": "ORDER",
+      "direction": "down",
+      "row": 0,
+      "col": 9,
+      "length": 5,
+      "themed": false
+    },
+    {
+      "number": 15,
+      "clue": "Honorees at a 1940s ticker-tape parade, for short",
+      "answer": "WWIVETS",
+      "direction": "down",
+      "row": 3,
+      "col": 4,
+      "length": 7,
+      "themed": false
+    },
+    {
+      "number": 18,
+      "clue": "\"___ this!\" (enthusiastic rallying cry)",
+      "answer": "LETSDO",
+      "direction": "down",
+      "row": 4,
+      "col": 6,
+      "length": 6,
+      "themed": false
+    },
+    {
+      "number": 19,
+      "clue": "Emphatic slang modifier before 'A'",
+      "answer": "EFFIN",
+      "direction": "down",
+      "row": 5,
+      "col": 0,
+      "length": 5,
+      "themed": false
+    },
+    {
+      "number": 20,
+      "clue": "David who sang 'Burning Down the House'",
+      "answer": "BYRNE",
+      "direction": "down",
+      "row": 5,
+      "col": 1,
+      "length": 5,
+      "themed": false
+    },
+    {
+      "number": 21,
+      "clue": "Nintendo consoles that preceded the Switch, familiarly",
+      "answer": "WIIUS",
+      "direction": "down",
+      "row": 5,
+      "col": 2,
+      "length": 5,
+      "themed": false
+    },
+    {
+      "number": 24,
+      "clue": "Distance across a bridge",
+      "answer": "SPAN",
+      "direction": "down",
+      "row": 6,
+      "col": 7,
+      "length": 4,
+      "themed": false
+    },
+    {
+      "number": 25,
+      "clue": "Goal of medical research",
+      "answer": "CURE",
+      "direction": "down",
+      "row": 6,
+      "col": 8,
+      "length": 4,
+      "themed": false
+    },
+    {
+      "number": 26,
+      "clue": "Fills up a tattoo artist's gun",
+      "answer": "INKS",
+      "direction": "down",
+      "row": 6,
+      "col": 9,
+      "length": 4,
+      "themed": false
+    },
+    {
+      "number": 28,
+      "clue": "Command given before offering a dog a treat",
+      "answer": "SIT",
+      "direction": "down",
+      "row": 7,
+      "col": 3,
+      "length": 3,
+      "themed": false
+    }
+  ],
+  "wordCount": 36
+}
