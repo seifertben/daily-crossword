@@ -1,0 +1,688 @@
+{
+  "date": "2026-12-06",
+  "width": 10,
+  "height": 10,
+  "grid": [
+    [
+      {
+        "solution": "M",
+        "number": 1
+      },
+      {
+        "solution": "C",
+        "number": 2
+      },
+      {
+        "solution": "J",
+        "number": 3
+      },
+      {
+        "solution": "O",
+        "number": 4
+      },
+      {
+        "solution": "B",
+        "number": 5
+      },
+      null,
+      null,
+      {
+        "solution": "W",
+        "number": 6
+      },
+      {
+        "solution": "T",
+        "number": 7
+      },
+      {
+        "solution": "A",
+        "number": 8
+      }
+    ],
+    [
+      {
+        "solution": "M",
+        "number": 9
+      },
+      {
+        "solution": "A"
+      },
+      {
+        "solution": "I"
+      },
+      {
+        "solution": "N"
+      },
+      {
+        "solution": "E"
+      },
+      null,
+      {
+        "solution": "H",
+        "number": 10
+      },
+      {
+        "solution": "E"
+      },
+      {
+        "solution": "A"
+      },
+      {
+        "solution": "L"
+      }
+    ],
+    [
+      {
+        "solution": "A",
+        "number": 11
+      },
+      {
+        "solution": "N"
+      },
+      {
+        "solution": "G"
+      },
+      {
+        "solution": "E"
+      },
+      {
+        "solution": "L"
+      },
+      null,
+      {
+        "solution": "V",
+        "number": 12
+      },
+      {
+        "solution": "E"
+      },
+      {
+        "solution": "R"
+      },
+      {
+        "solution": "B"
+      }
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      {
+        "solution": "L",
+        "number": 13
+      },
+      {
+        "solution": "A",
+        "number": 14
+      },
+      {
+        "solution": "A"
+      },
+      {
+        "solution": "L"
+      },
+      {
+        "solution": "A"
+      },
+      {
+        "solution": "A"
+      }
+    ],
+    [
+      {
+        "solution": "L",
+        "number": 15
+      },
+      {
+        "solution": "B",
+        "number": 16
+      },
+      {
+        "solution": "J",
+        "number": 17
+      },
+      null,
+      {
+        "solution": "M",
+        "number": 18
+      },
+      {
+        "solution": "L"
+      },
+      {
+        "solution": "C"
+      },
+      {
+        "solution": "A"
+      },
+      {
+        "solution": "R"
+      },
+      {
+        "solution": "R"
+      }
+    ],
+    [
+      {
+        "solution": "A",
+        "number": 19
+      },
+      {
+        "solution": "L"
+      },
+      {
+        "solution": "E"
+      },
+      {
+        "solution": "V",
+        "number": 20
+      },
+      {
+        "solution": "E"
+      },
+      {
+        "solution": "L"
+      },
+      null,
+      {
+        "solution": "D",
+        "number": 21
+      },
+      {
+        "solution": "A"
+      },
+      {
+        "solution": "N"
+      }
+    ],
+    [
+      {
+        "solution": "P",
+        "number": 22
+      },
+      {
+        "solution": "U"
+      },
+      {
+        "solution": "R"
+      },
+      {
+        "solution": "I"
+      },
+      {
+        "solution": "N"
+      },
+      {
+        "solution": "A"
+      },
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      {
+        "solution": "I",
+        "number": 23
+      },
+      {
+        "solution": "R"
+      },
+      {
+        "solution": "O"
+      },
+      {
+        "solution": "N"
+      },
+      null,
+      {
+        "solution": "G",
+        "number": 24
+      },
+      {
+        "solution": "E",
+        "number": 25
+      },
+      {
+        "solution": "T",
+        "number": 26
+      },
+      {
+        "solution": "A",
+        "number": 27
+      },
+      {
+        "solution": "D",
+        "number": 28
+      }
+    ],
+    [
+      {
+        "solution": "N",
+        "number": 29
+      },
+      {
+        "solution": "A"
+      },
+      {
+        "solution": "M"
+      },
+      {
+        "solution": "E"
+      },
+      null,
+      {
+        "solution": "E",
+        "number": 30
+      },
+      {
+        "solution": "R"
+      },
+      {
+        "solution": "I"
+      },
+      {
+        "solution": "C"
+      },
+      {
+        "solution": "I"
+      }
+    ],
+    [
+      {
+        "solution": "E",
+        "number": 31
+      },
+      {
+        "solution": "Y"
+      },
+      {
+        "solution": "E"
+      },
+      null,
+      null,
+      {
+        "solution": "S",
+        "number": 32
+      },
+      {
+        "solution": "A"
+      },
+      {
+        "solution": "L"
+      },
+      {
+        "solution": "T"
+      },
+      {
+        "solution": "Y"
+      }
+    ]
+  ],
+  "across": [
+    {
+      "number": 1,
+      "clue": "Low-paying position with little opportunity for advancement",
+      "answer": "MCJOB",
+      "direction": "across",
+      "row": 0,
+      "col": 0,
+      "length": 5,
+      "themed": false
+    },
+    {
+      "number": 6,
+      "clue": "Org. that puts Swiatek and Sabalenka on court",
+      "answer": "WTA",
+      "direction": "across",
+      "row": 0,
+      "col": 7,
+      "length": 3,
+      "themed": false
+    },
+    {
+      "number": 9,
+      "clue": "State famous for lobsters and blueberry pies",
+      "answer": "MAINE",
+      "direction": "across",
+      "row": 1,
+      "col": 0,
+      "length": 5,
+      "themed": false
+    },
+    {
+      "number": 10,
+      "clue": "Close up, like a fresh scratch",
+      "answer": "HEAL",
+      "direction": "across",
+      "row": 1,
+      "col": 6,
+      "length": 4,
+      "themed": false
+    },
+    {
+      "number": 11,
+      "clue": "Backer who puts up seed cash for a startup",
+      "answer": "ANGEL",
+      "direction": "across",
+      "row": 2,
+      "col": 0,
+      "length": 5,
+      "themed": false
+    },
+    {
+      "number": 12,
+      "clue": "Part of speech that shows action or state of being",
+      "answer": "VERB",
+      "direction": "across",
+      "row": 2,
+      "col": 6,
+      "length": 4,
+      "themed": false
+    },
+    {
+      "number": 13,
+      "clue": "Yellow, ball-loving Teletubby",
+      "answer": "LAALAA",
+      "direction": "across",
+      "row": 3,
+      "col": 4,
+      "length": 6,
+      "themed": false
+    },
+    {
+      "number": 15,
+      "clue": "President who signed the Civil Rights Act of 1964, informally",
+      "answer": "LBJ",
+      "direction": "across",
+      "row": 4,
+      "col": 0,
+      "length": 3,
+      "themed": false
+    },
+    {
+      "number": 18,
+      "clue": "Former Celtics player and coach who famously waved his towel",
+      "answer": "MLCARR",
+      "direction": "across",
+      "row": 4,
+      "col": 4,
+      "length": 6,
+      "themed": false
+    },
+    {
+      "number": 19,
+      "clue": "British high school exam standard",
+      "answer": "ALEVEL",
+      "direction": "across",
+      "row": 5,
+      "col": 0,
+      "length": 6,
+      "themed": false
+    },
+    {
+      "number": 21,
+      "clue": "Black belt rank in martial arts",
+      "answer": "DAN",
+      "direction": "across",
+      "row": 5,
+      "col": 7,
+      "length": 3,
+      "themed": false
+    },
+    {
+      "number": 22,
+      "clue": "Pet food giant known for its checkered logo",
+      "answer": "PURINA",
+      "direction": "across",
+      "row": 6,
+      "col": 0,
+      "length": 6,
+      "themed": false
+    },
+    {
+      "number": 23,
+      "clue": "Smooth out wrinkles in a shirt",
+      "answer": "IRON",
+      "direction": "across",
+      "row": 7,
+      "col": 0,
+      "length": 4,
+      "themed": false
+    },
+    {
+      "number": 24,
+      "clue": "Buy promo space in a paper, e.g.",
+      "answer": "GETAD",
+      "direction": "across",
+      "row": 7,
+      "col": 5,
+      "length": 5,
+      "themed": false
+    },
+    {
+      "number": 29,
+      "clue": "Moniker attached to a newborn",
+      "answer": "NAME",
+      "direction": "across",
+      "row": 8,
+      "col": 0,
+      "length": 4,
+      "themed": false
+    },
+    {
+      "number": 30,
+      "clue": "King of Sweden who was the son of Björn Ironside",
+      "answer": "ERICI",
+      "direction": "across",
+      "row": 8,
+      "col": 5,
+      "length": 5,
+      "themed": false
+    },
+    {
+      "number": 31,
+      "clue": "Needle opening or storm center",
+      "answer": "EYE",
+      "direction": "across",
+      "row": 9,
+      "col": 0,
+      "length": 3,
+      "themed": false
+    },
+    {
+      "number": 32,
+      "clue": "Slangily annoyed, or like pretzel dough",
+      "answer": "SALTY",
+      "direction": "across",
+      "row": 9,
+      "col": 5,
+      "length": 5,
+      "themed": false
+    }
+  ],
+  "down": [
+    {
+      "number": 1,
+      "clue": "Combat sport featuring the Octagon, for short",
+      "answer": "MMA",
+      "direction": "down",
+      "row": 0,
+      "col": 0,
+      "length": 3,
+      "themed": false
+    },
+    {
+      "number": 2,
+      "clue": "Soup holder that requires a opener",
+      "answer": "CAN",
+      "direction": "down",
+      "row": 0,
+      "col": 1,
+      "length": 3,
+      "themed": false
+    },
+    {
+      "number": 3,
+      "clue": "Lively dance featured at an Irish pub",
+      "answer": "JIG",
+      "direction": "down",
+      "row": 0,
+      "col": 2,
+      "length": 3,
+      "themed": false
+    },
+    {
+      "number": 4,
+      "clue": "Number of wheels on a unicycle",
+      "answer": "ONE",
+      "direction": "down",
+      "row": 0,
+      "col": 3,
+      "length": 3,
+      "themed": false
+    },
+    {
+      "number": 5,
+      "clue": "Hotel staffers who help carry luggage",
+      "answer": "BELLMEN",
+      "direction": "down",
+      "row": 0,
+      "col": 4,
+      "length": 7,
+      "themed": false
+    },
+    {
+      "number": 6,
+      "clue": "Young Scottish boy",
+      "answer": "WEELAD",
+      "direction": "down",
+      "row": 0,
+      "col": 7,
+      "length": 6,
+      "themed": false
+    },
+    {
+      "number": 7,
+      "clue": "Nonsensical syllables that precede \"boom-de-ay\"",
+      "answer": "TARARA",
+      "direction": "down",
+      "row": 0,
+      "col": 8,
+      "length": 6,
+      "themed": false
+    },
+    {
+      "number": 8,
+      "clue": "Damon who co-created the virtual band Gorillaz",
+      "answer": "ALBARN",
+      "direction": "down",
+      "row": 0,
+      "col": 9,
+      "length": 6,
+      "themed": false
+    },
+    {
+      "number": 10,
+      "clue": "System handling building temperature and airflow",
+      "answer": "HVAC",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "length": 4,
+      "themed": false
+    },
+    {
+      "number": 14,
+      "clue": "Welcome to everyone, young and old alike",
+      "answer": "ALLAGES",
+      "direction": "down",
+      "row": 3,
+      "col": 5,
+      "length": 7,
+      "themed": false
+    },
+    {
+      "number": 15,
+      "clue": "Relating to rabbits",
+      "answer": "LAPINE",
+      "direction": "down",
+      "row": 4,
+      "col": 0,
+      "length": 6,
+      "themed": false
+    },
+    {
+      "number": 16,
+      "clue": "High-def disc format that succeeded DVD",
+      "answer": "BLURAY",
+      "direction": "down",
+      "row": 4,
+      "col": 1,
+      "length": 6,
+      "themed": false
+    },
+    {
+      "number": 17,
+      "clue": "Saint who translated the Bible into Latin",
+      "answer": "JEROME",
+      "direction": "down",
+      "row": 4,
+      "col": 2,
+      "length": 6,
+      "themed": false
+    },
+    {
+      "number": 20,
+      "clue": "Tarzan's preferred mode of transit",
+      "answer": "VINE",
+      "direction": "down",
+      "row": 5,
+      "col": 3,
+      "length": 4,
+      "themed": false
+    },
+    {
+      "number": 25,
+      "clue": "Distinct block of historical time",
+      "answer": "ERA",
+      "direction": "down",
+      "row": 7,
+      "col": 6,
+      "length": 3,
+      "themed": false
+    },
+    {
+      "number": 26,
+      "clue": "\"Wait ___ tomorrow!\"",
+      "answer": "TIL",
+      "direction": "down",
+      "row": 7,
+      "col": 7,
+      "length": 3,
+      "themed": false
+    },
+    {
+      "number": 27,
+      "clue": "Perform on stage or a scene in a drama",
+      "answer": "ACT",
+      "direction": "down",
+      "row": 7,
+      "col": 8,
+      "length": 3,
+      "themed": false
+    },
+    {
+      "number": 28,
+      "clue": "Home improvement acronym for hands-on folks",
+      "answer": "DIY",
+      "direction": "down",
+      "row": 7,
+      "col": 9,
+      "length": 3,
+      "themed": false
+    }
+  ],
+  "wordCount": 36
+}
