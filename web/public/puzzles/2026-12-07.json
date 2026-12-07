@@ -1,0 +1,690 @@
+{
+  "date": "2026-12-07",
+  "width": 10,
+  "height": 10,
+  "grid": [
+    [
+      {
+        "solution": "L",
+        "number": 1
+      },
+      {
+        "solution": "A",
+        "number": 2
+      },
+      {
+        "solution": "M",
+        "number": 3
+      },
+      {
+        "solution": "B",
+        "number": 4
+      },
+      {
+        "solution": "S",
+        "number": 5
+      },
+      null,
+      null,
+      {
+        "solution": "A",
+        "number": 6
+      },
+      {
+        "solution": "R",
+        "number": 7
+      },
+      {
+        "solution": "E",
+        "number": 8
+      }
+    ],
+    [
+      {
+        "solution": "A",
+        "number": 9
+      },
+      {
+        "solution": "M"
+      },
+      {
+        "solution": "A"
+      },
+      {
+        "solution": "R"
+      },
+      {
+        "solution": "O"
+      },
+      null,
+      {
+        "solution": "P",
+        "number": 10
+      },
+      {
+        "solution": "I"
+      },
+      {
+        "solution": "E"
+      },
+      {
+        "solution": "S"
+      }
+    ],
+    [
+      {
+        "solution": "R",
+        "number": 11
+      },
+      {
+        "solution": "E"
+      },
+      {
+        "solution": "D"
+      },
+      {
+        "solution": "O"
+      },
+      {
+        "solution": "N"
+      },
+      null,
+      {
+        "solution": "I",
+        "number": 12
+      },
+      {
+        "solution": "N"
+      },
+      {
+        "solution": "N"
+      },
+      {
+        "solution": "S"
+      }
+    ],
+    [
+      {
+        "solution": "K",
+        "number": 13
+      },
+      {
+        "solution": "N"
+      },
+      {
+        "solution": "E"
+      },
+      {
+        "solution": "W"
+      },
+      null,
+      {
+        "solution": "A",
+        "number": 14
+      },
+      {
+        "solution": "C"
+      },
+      {
+        "solution": "T"
+      },
+      {
+        "solution": "T"
+      },
+      {
+        "solution": "O"
+      }
+    ],
+    [
+      null,
+      null,
+      null,
+      {
+        "solution": "N",
+        "number": 15
+      },
+      {
+        "solution": "O",
+        "number": 16
+      },
+      {
+        "solution": "W"
+      },
+      {
+        "solution": "K"
+      },
+      {
+        "solution": "I"
+      },
+      {
+        "solution": "S"
+      },
+      {
+        "solution": "S"
+      }
+    ],
+    [
+      {
+        "solution": "R",
+        "number": 17
+      },
+      {
+        "solution": "A",
+        "number": 18
+      },
+      {
+        "solution": "C",
+        "number": 19
+      },
+      {
+        "solution": "H"
+      },
+      {
+        "solution": "A"
+      },
+      {
+        "solution": "E"
+      },
+      {
+        "solution": "L"
+      },
+      null,
+      null,
+      null
+    ],
+    [
+      {
+        "solution": "A",
+        "number": 20
+      },
+      {
+        "solution": "L"
+      },
+      {
+        "solution": "O"
+      },
+      {
+        "solution": "A"
+      },
+      {
+        "solution": "F"
+      },
+      null,
+      {
+        "solution": "E",
+        "number": 21
+      },
+      {
+        "solution": "G",
+        "number": 22
+      },
+      {
+        "solution": "G",
+        "number": 23
+      },
+      {
+        "solution": "S",
+        "number": 24
+      }
+    ],
+    [
+      {
+        "solution": "M",
+        "number": 25
+      },
+      {
+        "solution": "I"
+      },
+      {
+        "solution": "N"
+      },
+      {
+        "solution": "I"
+      },
+      null,
+      {
+        "solution": "J",
+        "number": 26
+      },
+      {
+        "solution": "J"
+      },
+      {
+        "solution": "I"
+      },
+      {
+        "solution": "L"
+      },
+      {
+        "solution": "L"
+      }
+    ],
+    [
+      {
+        "solution": "E",
+        "number": 27
+      },
+      {
+        "solution": "V"
+      },
+      {
+        "solution": "E"
+      },
+      {
+        "solution": "R"
+      },
+      null,
+      {
+        "solution": "V",
+        "number": 28
+      },
+      {
+        "solution": "A"
+      },
+      {
+        "solution": "G"
+      },
+      {
+        "solution": "U"
+      },
+      {
+        "solution": "E"
+      }
+    ],
+    [
+      {
+        "solution": "N",
+        "number": 29
+      },
+      {
+        "solution": "E"
+      },
+      {
+        "solution": "S"
+      },
+      null,
+      null,
+      {
+        "solution": "C",
+        "number": 30
+      },
+      {
+        "solution": "R"
+      },
+      {
+        "solution": "I"
+      },
+      {
+        "solution": "E"
+      },
+      {
+        "solution": "D"
+      }
+    ]
+  ],
+  "across": [
+    {
+      "number": 1,
+      "clue": "Young sheep in a pasture",
+      "answer": "LAMBS",
+      "direction": "across",
+      "row": 0,
+      "col": 0,
+      "length": 5,
+      "themed": false
+    },
+    {
+      "number": 6,
+      "clue": "\"We ___ the Champions\" (Queen classic)",
+      "answer": "ARE",
+      "direction": "across",
+      "row": 0,
+      "col": 7,
+      "length": 3,
+      "themed": false
+    },
+    {
+      "number": 9,
+      "clue": "Bittersweet Italian liqueur often served after dinner",
+      "answer": "AMARO",
+      "direction": "across",
+      "row": 1,
+      "col": 0,
+      "length": 5,
+      "themed": false
+    },
+    {
+      "number": 10,
+      "clue": "Desserts often cooling on a windowsill",
+      "answer": "PIES",
+      "direction": "across",
+      "row": 1,
+      "col": 6,
+      "length": 4,
+      "themed": false
+    },
+    {
+      "number": 11,
+      "clue": "Put back on, as a coat",
+      "answer": "REDON",
+      "direction": "across",
+      "row": 2,
+      "col": 0,
+      "length": 5,
+      "themed": false
+    },
+    {
+      "number": 12,
+      "clue": "Cozy spots for weary travelers to spend the night",
+      "answer": "INNS",
+      "direction": "across",
+      "row": 2,
+      "col": 6,
+      "length": 4,
+      "themed": false
+    },
+    {
+      "number": 13,
+      "clue": "Had no doubt about",
+      "answer": "KNEW",
+      "direction": "across",
+      "row": 3,
+      "col": 0,
+      "length": 4,
+      "themed": false
+    },
+    {
+      "number": 14,
+      "clue": "Follow orders from, as an authority",
+      "answer": "ACTTO",
+      "direction": "across",
+      "row": 3,
+      "col": 5,
+      "length": 5,
+      "themed": false
+    },
+    {
+      "number": 15,
+      "clue": "\"You may ___ the bride\" (classic romantic directive)",
+      "answer": "NOWKISS",
+      "direction": "across",
+      "row": 4,
+      "col": 3,
+      "length": 7,
+      "themed": false
+    },
+    {
+      "number": 17,
+      "clue": "TV chef Ray who popularised \"EVOO\"",
+      "answer": "RACHAEL",
+      "direction": "across",
+      "row": 5,
+      "col": 0,
+      "length": 7,
+      "themed": false
+    },
+    {
+      "number": 20,
+      "clue": "\"Half ___ is better than none\"",
+      "answer": "ALOAF",
+      "direction": "across",
+      "row": 6,
+      "col": 0,
+      "length": 5,
+      "themed": false
+    },
+    {
+      "number": 21,
+      "clue": "Breakfast order that might be scrambled or poached",
+      "answer": "EGGS",
+      "direction": "across",
+      "row": 6,
+      "col": 6,
+      "length": 4,
+      "themed": false
+    },
+    {
+      "number": 25,
+      "clue": "Skirt style that ends well above the knee",
+      "answer": "MINI",
+      "direction": "across",
+      "row": 7,
+      "col": 0,
+      "length": 4,
+      "themed": false
+    },
+    {
+      "number": 26,
+      "clue": "Women's apparel retailer named after two identical letters",
+      "answer": "JJILL",
+      "direction": "across",
+      "row": 7,
+      "col": 5,
+      "length": 5,
+      "themed": false
+    },
+    {
+      "number": 27,
+      "clue": "At any time in history",
+      "answer": "EVER",
+      "direction": "across",
+      "row": 8,
+      "col": 0,
+      "length": 4,
+      "themed": false
+    },
+    {
+      "number": 28,
+      "clue": "Not clearly expressed",
+      "answer": "VAGUE",
+      "direction": "across",
+      "row": 8,
+      "col": 5,
+      "length": 5,
+      "themed": false
+    },
+    {
+      "number": 29,
+      "clue": "Classic 80s gaming system that played Super Mario Bros.",
+      "answer": "NES",
+      "direction": "across",
+      "row": 9,
+      "col": 0,
+      "length": 3,
+      "themed": false
+    },
+    {
+      "number": 30,
+      "clue": "Shed tears during a sad movie",
+      "answer": "CRIED",
+      "direction": "across",
+      "row": 9,
+      "col": 5,
+      "length": 5,
+      "themed": false
+    }
+  ],
+  "down": [
+    {
+      "number": 1,
+      "clue": "Carefree adventure or a songbird",
+      "answer": "LARK",
+      "direction": "down",
+      "row": 0,
+      "col": 0,
+      "length": 4,
+      "themed": false
+    },
+    {
+      "number": 2,
+      "clue": "Prayer-ending word",
+      "answer": "AMEN",
+      "direction": "down",
+      "row": 0,
+      "col": 1,
+      "length": 4,
+      "themed": false
+    },
+    {
+      "number": 3,
+      "clue": "Constructed or created",
+      "answer": "MADE",
+      "direction": "down",
+      "row": 0,
+      "col": 2,
+      "length": 4,
+      "themed": false
+    },
+    {
+      "number": 4,
+      "clue": "Brunette's natural feature",
+      "answer": "BROWNHAIR",
+      "direction": "down",
+      "row": 0,
+      "col": 3,
+      "length": 9,
+      "themed": false
+    },
+    {
+      "number": 5,
+      "clue": "Male child",
+      "answer": "SON",
+      "direction": "down",
+      "row": 0,
+      "col": 4,
+      "length": 3,
+      "themed": false
+    },
+    {
+      "number": 6,
+      "clue": "Sojourner Truth's famous speech question: \"___ a Woman?\"",
+      "answer": "AINTI",
+      "direction": "down",
+      "row": 0,
+      "col": 7,
+      "length": 5,
+      "themed": false
+    },
+    {
+      "number": 7,
+      "clue": "Monthly landlord collections",
+      "answer": "RENTS",
+      "direction": "down",
+      "row": 0,
+      "col": 8,
+      "length": 5,
+      "themed": false
+    },
+    {
+      "number": 8,
+      "clue": "Canadian gas stations with a red-and-white logo",
+      "answer": "ESSOS",
+      "direction": "down",
+      "row": 0,
+      "col": 9,
+      "length": 5,
+      "themed": false
+    },
+    {
+      "number": 10,
+      "clue": "Glass container that requires a tight grip to open",
+      "answer": "PICKLEJAR",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "length": 9,
+      "themed": false
+    },
+    {
+      "number": 14,
+      "clue": "Reaction to a breathtaking fireworks finale",
+      "answer": "AWE",
+      "direction": "down",
+      "row": 3,
+      "col": 5,
+      "length": 3,
+      "themed": false
+    },
+    {
+      "number": 16,
+      "clue": "Clumsy sort who keeps bumping into coffee tables",
+      "answer": "OAF",
+      "direction": "down",
+      "row": 4,
+      "col": 4,
+      "length": 3,
+      "themed": false
+    },
+    {
+      "number": 17,
+      "clue": "Noodle dish popular in college dorms",
+      "answer": "RAMEN",
+      "direction": "down",
+      "row": 5,
+      "col": 0,
+      "length": 5,
+      "themed": false
+    },
+    {
+      "number": 18,
+      "clue": "Kicking and breathing",
+      "answer": "ALIVE",
+      "direction": "down",
+      "row": 5,
+      "col": 1,
+      "length": 5,
+      "themed": false
+    },
+    {
+      "number": 19,
+      "clue": "Orange traffic markers on the highway",
+      "answer": "CONES",
+      "direction": "down",
+      "row": 5,
+      "col": 2,
+      "length": 5,
+      "themed": false
+    },
+    {
+      "number": 22,
+      "clue": "Supermodel Hadid who graces fashion runways",
+      "answer": "GIGI",
+      "direction": "down",
+      "row": 6,
+      "col": 7,
+      "length": 4,
+      "themed": false
+    },
+    {
+      "number": 23,
+      "clue": "Craft room adhesive",
+      "answer": "GLUE",
+      "direction": "down",
+      "row": 6,
+      "col": 8,
+      "length": 4,
+      "themed": false
+    },
+    {
+      "number": 24,
+      "clue": "Vehicle that relies on snow and gravity",
+      "answer": "SLED",
+      "direction": "down",
+      "row": 6,
+      "col": 9,
+      "length": 4,
+      "themed": false
+    },
+    {
+      "number": 26,
+      "clue": "Brand that co-developed the VHS format",
+      "answer": "JVC",
+      "direction": "down",
+      "row": 7,
+      "col": 5,
+      "length": 3,
+      "themed": false
+    }
+  ],
+  "wordCount": 36
+}
