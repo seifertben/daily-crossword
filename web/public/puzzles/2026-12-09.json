@@ -1,0 +1,693 @@
+{
+  "date": "2026-12-09",
+  "width": 10,
+  "height": 10,
+  "grid": [
+    [
+      {
+        "solution": "O",
+        "number": 1
+      },
+      {
+        "solution": "S",
+        "number": 2
+      },
+      {
+        "solution": "W",
+        "number": 3
+      },
+      {
+        "solution": "A",
+        "number": 4
+      },
+      {
+        "solution": "L",
+        "number": 5
+      },
+      {
+        "solution": "T",
+        "number": 6
+      },
+      null,
+      {
+        "solution": "N",
+        "number": 7
+      },
+      {
+        "solution": "A",
+        "number": 8
+      },
+      {
+        "solution": "B",
+        "number": 9
+      }
+    ],
+    [
+      {
+        "solution": "N",
+        "number": 10
+      },
+      {
+        "solution": "O"
+      },
+      {
+        "solution": "O"
+      },
+      {
+        "solution": "K"
+      },
+      {
+        "solution": "I"
+      },
+      {
+        "solution": "E"
+      },
+      null,
+      {
+        "solution": "A",
+        "number": 11
+      },
+      {
+        "solution": "L"
+      },
+      {
+        "solution": "E"
+      }
+    ],
+    [
+      {
+        "solution": "E",
+        "number": 12
+      },
+      {
+        "solution": "A"
+      },
+      {
+        "solution": "R"
+      },
+      {
+        "solution": "S"
+      },
+      {
+        "solution": "E"
+      },
+      {
+        "solution": "T"
+      },
+      null,
+      {
+        "solution": "M",
+        "number": 13
+      },
+      {
+        "solution": "I"
+      },
+      {
+        "solution": "A"
+      }
+    ],
+    [
+      null,
+      {
+        "solution": "P",
+        "number": 14
+      },
+      {
+        "solution": "E"
+      },
+      {
+        "solution": "T"
+      },
+      null,
+      {
+        "solution": "R",
+        "number": 15
+      },
+      {
+        "solution": "A",
+        "number": 16
+      },
+      {
+        "solution": "C"
+      },
+      {
+        "solution": "E"
+      },
+      {
+        "solution": "D"
+      }
+    ],
+    [
+      null,
+      null,
+      null,
+      {
+        "solution": "E",
+        "number": 17
+      },
+      {
+        "solution": "D",
+        "number": 18
+      },
+      {
+        "solution": "I"
+      },
+      {
+        "solution": "S"
+      },
+      {
+        "solution": "O"
+      },
+      {
+        "solution": "N"
+      },
+      {
+        "solution": "S"
+      }
+    ],
+    [
+      {
+        "solution": "C",
+        "number": 19
+      },
+      {
+        "solution": "F",
+        "number": 20
+      },
+      {
+        "solution": "L",
+        "number": 21
+      },
+      {
+        "solution": "E"
+      },
+      {
+        "solution": "A"
+      },
+      {
+        "solution": "S"
+      },
+      {
+        "solution": "T"
+      },
+      null,
+      null,
+      null
+    ],
+    [
+      {
+        "solution": "C",
+        "number": 22
+      },
+      {
+        "solution": "O"
+      },
+      {
+        "solution": "O"
+      },
+      {
+        "solution": "L"
+      },
+      {
+        "solution": "S"
+      },
+      null,
+      {
+        "solution": "A",
+        "number": 23
+      },
+      {
+        "solution": "L",
+        "number": 24
+      },
+      {
+        "solution": "A",
+        "number": 25
+      },
+      null
+    ],
+    [
+      {
+        "solution": "O",
+        "number": 26
+      },
+      {
+        "solution": "U"
+      },
+      {
+        "solution": "R"
+      },
+      null,
+      {
+        "solution": "A",
+        "number": 27
+      },
+      {
+        "solution": "F",
+        "number": 28
+      },
+      {
+        "solution": "R"
+      },
+      {
+        "solution": "I"
+      },
+      {
+        "solution": "K"
+      },
+      {
+        "solution": "A",
+        "number": 29
+      }
+    ],
+    [
+      {
+        "solution": "D",
+        "number": 30
+      },
+      {
+        "solution": "R"
+      },
+      {
+        "solution": "E"
+      },
+      null,
+      {
+        "solution": "N",
+        "number": 31
+      },
+      {
+        "solution": "O"
+      },
+      {
+        "solution": "T"
+      },
+      {
+        "solution": "F"
+      },
+      {
+        "solution": "A"
+      },
+      {
+        "solution": "R"
+      }
+    ],
+    [
+      {
+        "solution": "E",
+        "number": 32
+      },
+      {
+        "solution": "L"
+      },
+      {
+        "solution": "M"
+      },
+      null,
+      {
+        "solution": "I",
+        "number": 33
+      },
+      {
+        "solution": "G"
+      },
+      {
+        "solution": "E"
+      },
+      {
+        "solution": "T"
+      },
+      {
+        "solution": "I"
+      },
+      {
+        "solution": "T"
+      }
+    ]
+  ],
+  "across": [
+    {
+      "number": 1,
+      "clue": "Comedian and actor Patton",
+      "answer": "OSWALT",
+      "direction": "across",
+      "row": 0,
+      "col": 0,
+      "length": 6,
+      "themed": false
+    },
+    {
+      "number": 7,
+      "clue": "Catch in the act",
+      "answer": "NAB",
+      "direction": "across",
+      "row": 0,
+      "col": 7,
+      "length": 3,
+      "themed": false
+    },
+    {
+      "number": 10,
+      "clue": "Limp Bizkit hit about intimate physical affection",
+      "answer": "NOOKIE",
+      "direction": "across",
+      "row": 1,
+      "col": 0,
+      "length": 6,
+      "themed": false
+    },
+    {
+      "number": 11,
+      "clue": "Draft pick served in a pint glass",
+      "answer": "ALE",
+      "direction": "across",
+      "row": 1,
+      "col": 7,
+      "length": 3,
+      "themed": false
+    },
+    {
+      "number": 12,
+      "clue": "Hands-free audio device worn on the head",
+      "answer": "EARSET",
+      "direction": "across",
+      "row": 2,
+      "col": 0,
+      "length": 6,
+      "themed": false
+    },
+    {
+      "number": 13,
+      "clue": "Farrow of \"Rosemary's Baby\"",
+      "answer": "MIA",
+      "direction": "across",
+      "row": 2,
+      "col": 7,
+      "length": 3,
+      "themed": false
+    },
+    {
+      "number": 14,
+      "clue": "Pampered indoor companion",
+      "answer": "PET",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "length": 3,
+      "themed": false
+    },
+    {
+      "number": 15,
+      "clue": "Sped down the track",
+      "answer": "RACED",
+      "direction": "across",
+      "row": 3,
+      "col": 5,
+      "length": 5,
+      "themed": false
+    },
+    {
+      "number": 17,
+      "clue": "Inventions from the Wizard of Menlo Park, informally",
+      "answer": "EDISONS",
+      "direction": "across",
+      "row": 4,
+      "col": 3,
+      "length": 7,
+      "themed": false
+    },
+    {
+      "number": 19,
+      "clue": "Division featuring the Toronto Argonauts, for short",
+      "answer": "CFLEAST",
+      "direction": "across",
+      "row": 5,
+      "col": 0,
+      "length": 7,
+      "themed": false
+    },
+    {
+      "number": 22,
+      "clue": "Chills on the windowsill, like a freshly baked pie",
+      "answer": "COOLS",
+      "direction": "across",
+      "row": 6,
+      "col": 0,
+      "length": 5,
+      "themed": false
+    },
+    {
+      "number": 23,
+      "clue": "Chicken ___ king",
+      "answer": "ALA",
+      "direction": "across",
+      "row": 6,
+      "col": 6,
+      "length": 3,
+      "themed": false
+    },
+    {
+      "number": 26,
+      "clue": "Sharing word before \"Town\" or \"Gang\"",
+      "answer": "OUR",
+      "direction": "across",
+      "row": 7,
+      "col": 0,
+      "length": 3,
+      "themed": false
+    },
+    {
+      "number": 27,
+      "clue": "Bambaataa of early hip-hop",
+      "answer": "AFRIKA",
+      "direction": "across",
+      "row": 7,
+      "col": 4,
+      "length": 6,
+      "themed": false
+    },
+    {
+      "number": 30,
+      "clue": "Hip-hop pioneer who launched Beats headphones",
+      "answer": "DRE",
+      "direction": "across",
+      "row": 8,
+      "col": 0,
+      "length": 3,
+      "themed": false
+    },
+    {
+      "number": 31,
+      "clue": "Just around the corner, distance-wise",
+      "answer": "NOTFAR",
+      "direction": "across",
+      "row": 8,
+      "col": 4,
+      "length": 6,
+      "themed": false
+    },
+    {
+      "number": 32,
+      "clue": "Shade provider on Nightmare Street?",
+      "answer": "ELM",
+      "direction": "across",
+      "row": 9,
+      "col": 0,
+      "length": 3,
+      "themed": false
+    },
+    {
+      "number": 33,
+      "clue": "\"Ah, now the joke makes sense!\"",
+      "answer": "IGETIT",
+      "direction": "across",
+      "row": 9,
+      "col": 4,
+      "length": 6,
+      "themed": false
+    }
+  ],
+  "down": [
+    {
+      "number": 1,
+      "clue": "The loneliest number, per a famous song",
+      "answer": "ONE",
+      "direction": "down",
+      "row": 0,
+      "col": 0,
+      "length": 3,
+      "themed": false
+    },
+    {
+      "number": 2,
+      "clue": "Bar in a shower or a daytime drama",
+      "answer": "SOAP",
+      "direction": "down",
+      "row": 0,
+      "col": 1,
+      "length": 4,
+      "themed": false
+    },
+    {
+      "number": 3,
+      "clue": "Had on, as a tuxedo",
+      "answer": "WORE",
+      "direction": "down",
+      "row": 0,
+      "col": 2,
+      "length": 4,
+      "themed": false
+    },
+    {
+      "number": 4,
+      "clue": "Major American industrial manufacturer merged into Cleveland-Cliffs",
+      "answer": "AKSTEEL",
+      "direction": "down",
+      "row": 0,
+      "col": 3,
+      "length": 7,
+      "themed": false
+    },
+    {
+      "number": 5,
+      "clue": "Tell a tall tale with a straight face",
+      "answer": "LIE",
+      "direction": "down",
+      "row": 0,
+      "col": 4,
+      "length": 3,
+      "themed": false
+    },
+    {
+      "number": 6,
+      "clue": "Video game about fitting falling blocks together",
+      "answer": "TETRIS",
+      "direction": "down",
+      "row": 0,
+      "col": 5,
+      "length": 6,
+      "themed": false
+    },
+    {
+      "number": 7,
+      "clue": "Video game company behind Pac-Man",
+      "answer": "NAMCO",
+      "direction": "down",
+      "row": 0,
+      "col": 7,
+      "length": 5,
+      "themed": false
+    },
+    {
+      "number": 8,
+      "clue": "Visitor from outer space",
+      "answer": "ALIEN",
+      "direction": "down",
+      "row": 0,
+      "col": 8,
+      "length": 5,
+      "themed": false
+    },
+    {
+      "number": 9,
+      "clue": "Mardi Gras balcony throws",
+      "answer": "BEADS",
+      "direction": "down",
+      "row": 0,
+      "col": 9,
+      "length": 5,
+      "themed": false
+    },
+    {
+      "number": 16,
+      "clue": "Ancient Middle Eastern goddess of fertility and war",
+      "answer": "ASTARTE",
+      "direction": "down",
+      "row": 3,
+      "col": 6,
+      "length": 7,
+      "themed": false
+    },
+    {
+      "number": 18,
+      "clue": "Bottled water brand owned by Coca-Cola",
+      "answer": "DASANI",
+      "direction": "down",
+      "row": 4,
+      "col": 4,
+      "length": 6,
+      "themed": false
+    },
+    {
+      "number": 19,
+      "clue": "Early standard for UNIX software development",
+      "answer": "CCODE",
+      "direction": "down",
+      "row": 5,
+      "col": 0,
+      "length": 5,
+      "themed": false
+    },
+    {
+      "number": 20,
+      "clue": "High-octane fuel additive once used in aviation, for short",
+      "answer": "FOURL",
+      "direction": "down",
+      "row": 5,
+      "col": 1,
+      "length": 5,
+      "themed": false
+    },
+    {
+      "number": 21,
+      "clue": "Start of a standard dummy text phrase in design",
+      "answer": "LOREM",
+      "direction": "down",
+      "row": 5,
+      "col": 2,
+      "length": 5,
+      "themed": false
+    },
+    {
+      "number": 24,
+      "clue": "Free ride given to a friend",
+      "answer": "LIFT",
+      "direction": "down",
+      "row": 6,
+      "col": 7,
+      "length": 4,
+      "themed": false
+    },
+    {
+      "number": 25,
+      "clue": "Japanese electronics brand known for audio equipment",
+      "answer": "AKAI",
+      "direction": "down",
+      "row": 6,
+      "col": 8,
+      "length": 4,
+      "themed": false
+    },
+    {
+      "number": 28,
+      "clue": "Cloud that hugs the ground",
+      "answer": "FOG",
+      "direction": "down",
+      "row": 7,
+      "col": 5,
+      "length": 3,
+      "themed": false
+    },
+    {
+      "number": 29,
+      "clue": "Gallery filler or a guy's name",
+      "answer": "ART",
+      "direction": "down",
+      "row": 7,
+      "col": 9,
+      "length": 3,
+      "themed": false
+    }
+  ],
+  "wordCount": 36
+}
