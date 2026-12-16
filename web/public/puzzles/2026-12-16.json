@@ -1,0 +1,666 @@
+{
+  "date": "2026-12-16",
+  "width": 10,
+  "height": 10,
+  "grid": [
+    [
+      null,
+      {
+        "solution": "A",
+        "number": 1
+      },
+      {
+        "solution": "S",
+        "number": 2
+      },
+      {
+        "solution": "K",
+        "number": 3
+      },
+      null,
+      {
+        "solution": "C",
+        "number": 4
+      },
+      {
+        "solution": "E",
+        "number": 5
+      },
+      {
+        "solution": "L",
+        "number": 6
+      },
+      {
+        "solution": "E",
+        "number": 7
+      },
+      {
+        "solution": "B",
+        "number": 8
+      }
+    ],
+    [
+      null,
+      {
+        "solution": "B",
+        "number": 9
+      },
+      {
+        "solution": "O"
+      },
+      {
+        "solution": "I"
+      },
+      {
+        "solution": "L",
+        "number": 10
+      },
+      {
+        "solution": "A"
+      },
+      {
+        "solution": "L"
+      },
+      {
+        "solution": "I"
+      },
+      {
+        "solution": "V"
+      },
+      {
+        "solution": "E"
+      }
+    ],
+    [
+      null,
+      {
+        "solution": "B",
+        "number": 11
+      },
+      {
+        "solution": "I"
+      },
+      {
+        "solution": "S"
+      },
+      {
+        "solution": "O"
+      },
+      {
+        "solution": "N"
+      },
+      {
+        "solution": "M"
+      },
+      {
+        "solution": "E"
+      },
+      {
+        "solution": "A"
+      },
+      {
+        "solution": "T"
+      }
+    ],
+    [
+      {
+        "solution": "P",
+        "number": 12
+      },
+      {
+        "solution": "A"
+      },
+      {
+        "solution": "S"
+      },
+      {
+        "solution": "S"
+      },
+      {
+        "solution": "G"
+      },
+      {
+        "solution": "A"
+      },
+      {
+        "solution": "S"
+      },
+      null,
+      null,
+      null
+    ],
+    [
+      {
+        "solution": "O",
+        "number": 13
+      },
+      {
+        "solution": "D"
+      },
+      {
+        "solution": "E"
+      },
+      null,
+      null,
+      {
+        "solution": "L",
+        "number": 14
+      },
+      {
+        "solution": "T"
+      },
+      {
+        "solution": "I",
+        "number": 15
+      },
+      {
+        "solution": "L",
+        "number": 16
+      },
+      {
+        "solution": "E",
+        "number": 17
+      }
+    ],
+    [
+      {
+        "solution": "T",
+        "number": 18
+      },
+      {
+        "solution": "O"
+      },
+      {
+        "solution": "E"
+      },
+      {
+        "solution": "I",
+        "number": 19
+      },
+      {
+        "solution": "N",
+        "number": 20
+      },
+      null,
+      null,
+      {
+        "solution": "M",
+        "number": 21
+      },
+      {
+        "solution": "O"
+      },
+      {
+        "solution": "W"
+      }
+    ],
+    [
+      null,
+      null,
+      null,
+      {
+        "solution": "C",
+        "number": 22
+      },
+      {
+        "solution": "A"
+      },
+      {
+        "solution": "R",
+        "number": 23
+      },
+      {
+        "solution": "S",
+        "number": 24
+      },
+      {
+        "solution": "H"
+      },
+      {
+        "solution": "O"
+      },
+      {
+        "solution": "W"
+      }
+    ],
+    [
+      {
+        "solution": "P",
+        "number": 25
+      },
+      {
+        "solution": "A",
+        "number": 26
+      },
+      {
+        "solution": "J",
+        "number": 27
+      },
+      {
+        "solution": "A"
+      },
+      {
+        "solution": "M"
+      },
+      {
+        "solution": "A"
+      },
+      {
+        "solution": "T"
+      },
+      {
+        "solution": "O"
+      },
+      {
+        "solution": "P"
+      },
+      null
+    ],
+    [
+      {
+        "solution": "S",
+        "number": 28
+      },
+      {
+        "solution": "T"
+      },
+      {
+        "solution": "O"
+      },
+      {
+        "solution": "L"
+      },
+      {
+        "solution": "E"
+      },
+      {
+        "solution": "H"
+      },
+      {
+        "solution": "O"
+      },
+      {
+        "solution": "M"
+      },
+      {
+        "solution": "E"
+      },
+      null
+    ],
+    [
+      {
+        "solution": "P",
+        "number": 29
+      },
+      {
+        "solution": "E"
+      },
+      {
+        "solution": "E"
+      },
+      {
+        "solution": "L"
+      },
+      {
+        "solution": "S"
+      },
+      null,
+      {
+        "solution": "P",
+        "number": 30
+      },
+      {
+        "solution": "E"
+      },
+      {
+        "solution": "R"
+      },
+      null
+    ]
+  ],
+  "across": [
+    {
+      "number": 1,
+      "clue": "Inquire about a price",
+      "answer": "ASK",
+      "direction": "across",
+      "row": 0,
+      "col": 1,
+      "length": 3,
+      "themed": false
+    },
+    {
+      "number": 4,
+      "clue": "VIP seen on a red carpet, informally",
+      "answer": "CELEB",
+      "direction": "across",
+      "row": 0,
+      "col": 5,
+      "length": 5,
+      "themed": false
+    },
+    {
+      "number": 9,
+      "clue": "Prepare a lobster the traditional way",
+      "answer": "BOILALIVE",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "length": 9,
+      "themed": false
+    },
+    {
+      "number": 11,
+      "clue": "Lean red protein from a prairie grazer",
+      "answer": "BISONMEAT",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "length": 9,
+      "themed": false
+    },
+    {
+      "number": 12,
+      "clue": "Break wind quietly",
+      "answer": "PASSGAS",
+      "direction": "across",
+      "row": 3,
+      "col": 0,
+      "length": 7,
+      "themed": false
+    },
+    {
+      "number": 13,
+      "clue": "Poem full of praise",
+      "answer": "ODE",
+      "direction": "across",
+      "row": 4,
+      "col": 0,
+      "length": 3,
+      "themed": false
+    },
+    {
+      "number": 14,
+      "clue": "Scrabble piece worth one point",
+      "answer": "LTILE",
+      "direction": "across",
+      "row": 4,
+      "col": 5,
+      "length": 5,
+      "themed": false
+    },
+    {
+      "number": 18,
+      "clue": "Walk with feet turned inward",
+      "answer": "TOEIN",
+      "direction": "across",
+      "row": 5,
+      "col": 0,
+      "length": 5,
+      "themed": false
+    },
+    {
+      "number": 21,
+      "clue": "Trim the front yard",
+      "answer": "MOW",
+      "direction": "across",
+      "row": 5,
+      "col": 7,
+      "length": 3,
+      "themed": false
+    },
+    {
+      "number": 22,
+      "clue": "Exhibition featuring classic Audis and Ferraris",
+      "answer": "CARSHOW",
+      "direction": "across",
+      "row": 6,
+      "col": 3,
+      "length": 7,
+      "themed": false
+    },
+    {
+      "number": 25,
+      "clue": "Buttoned half of a cozy bedtime outfit",
+      "answer": "PAJAMATOP",
+      "direction": "across",
+      "row": 7,
+      "col": 0,
+      "length": 9,
+      "themed": false
+    },
+    {
+      "number": 28,
+      "clue": "Slipped past the catcher for a legendary baseball score",
+      "answer": "STOLEHOME",
+      "direction": "across",
+      "row": 8,
+      "col": 0,
+      "length": 9,
+      "themed": false
+    },
+    {
+      "number": 29,
+      "clue": "Rinds tossed into a compost bin",
+      "answer": "PEELS",
+      "direction": "across",
+      "row": 9,
+      "col": 0,
+      "length": 5,
+      "themed": false
+    },
+    {
+      "number": 30,
+      "clue": "According to, as instructions",
+      "answer": "PER",
+      "direction": "across",
+      "row": 9,
+      "col": 6,
+      "length": 3,
+      "themed": false
+    }
+  ],
+  "down": [
+    {
+      "number": 1,
+      "clue": "Claudio who conducted the Berlin Philharmonic",
+      "answer": "ABBADO",
+      "direction": "down",
+      "row": 0,
+      "col": 1,
+      "length": 6,
+      "themed": false
+    },
+    {
+      "number": 2,
+      "clue": "\"Ah, that makes sense now\"",
+      "answer": "SOISEE",
+      "direction": "down",
+      "row": 0,
+      "col": 2,
+      "length": 6,
+      "themed": false
+    },
+    {
+      "number": 3,
+      "clue": "X in a signed love letter",
+      "answer": "KISS",
+      "direction": "down",
+      "row": 0,
+      "col": 3,
+      "length": 4,
+      "themed": false
+    },
+    {
+      "number": 4,
+      "clue": "Man-made waterway like Panama or Suez",
+      "answer": "CANAL",
+      "direction": "down",
+      "row": 0,
+      "col": 5,
+      "length": 5,
+      "themed": false
+    },
+    {
+      "number": 5,
+      "clue": "Fictional street of cinematic nightmares: Abbr.",
+      "answer": "ELMST",
+      "direction": "down",
+      "row": 0,
+      "col": 6,
+      "length": 5,
+      "themed": false
+    },
+    {
+      "number": 6,
+      "clue": "Fabrication that might fail a polygraph",
+      "answer": "LIE",
+      "direction": "down",
+      "row": 0,
+      "col": 7,
+      "length": 3,
+      "themed": false
+    },
+    {
+      "number": 7,
+      "clue": "Longoria of \"Desperate Housewives\"",
+      "answer": "EVA",
+      "direction": "down",
+      "row": 0,
+      "col": 8,
+      "length": 3,
+      "themed": false
+    },
+    {
+      "number": 8,
+      "clue": "Put one's money where one's mouth is",
+      "answer": "BET",
+      "direction": "down",
+      "row": 0,
+      "col": 9,
+      "length": 3,
+      "themed": false
+    },
+    {
+      "number": 10,
+      "clue": "Captain's journal on the Enterprise",
+      "answer": "LOG",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "length": 3,
+      "themed": false
+    },
+    {
+      "number": 12,
+      "clue": "Where chips accumulate during poker",
+      "answer": "POT",
+      "direction": "down",
+      "row": 3,
+      "col": 0,
+      "length": 3,
+      "themed": false
+    },
+    {
+      "number": 15,
+      "clue": "Shout upon walking through the front door",
+      "answer": "IMHOME",
+      "direction": "down",
+      "row": 4,
+      "col": 7,
+      "length": 6,
+      "themed": false
+    },
+    {
+      "number": 16,
+      "clue": "1994 golf comedy starring Bill Murray as a wild caddy",
+      "answer": "LOOPER",
+      "direction": "down",
+      "row": 4,
+      "col": 8,
+      "length": 6,
+      "themed": false
+    },
+    {
+      "number": 17,
+      "clue": "\"That's absolutely disgusting!\"",
+      "answer": "EWW",
+      "direction": "down",
+      "row": 4,
+      "col": 9,
+      "length": 3,
+      "themed": false
+    },
+    {
+      "number": 19,
+      "clue": "Poker player's response to match a raise",
+      "answer": "ICALL",
+      "direction": "down",
+      "row": 5,
+      "col": 3,
+      "length": 5,
+      "themed": false
+    },
+    {
+      "number": 20,
+      "clue": "What a substitute teacher calls out during attendance",
+      "answer": "NAMES",
+      "direction": "down",
+      "row": 5,
+      "col": 4,
+      "length": 5,
+      "themed": false
+    },
+    {
+      "number": 23,
+      "clue": "Shout heard from the student section",
+      "answer": "RAH",
+      "direction": "down",
+      "row": 6,
+      "col": 5,
+      "length": 3,
+      "themed": false
+    },
+    {
+      "number": 24,
+      "clue": "What a red octagonal sign commands",
+      "answer": "STOP",
+      "direction": "down",
+      "row": 6,
+      "col": 6,
+      "length": 4,
+      "themed": false
+    },
+    {
+      "number": 25,
+      "clue": "Handheld Sony gaming device of the 2000s, for short",
+      "answer": "PSP",
+      "direction": "down",
+      "row": 7,
+      "col": 0,
+      "length": 3,
+      "themed": false
+    },
+    {
+      "number": 26,
+      "clue": "Finished off dinner",
+      "answer": "ATE",
+      "direction": "down",
+      "row": 7,
+      "col": 1,
+      "length": 3,
+      "themed": false
+    },
+    {
+      "number": 27,
+      "clue": "Morning cup of coffee, colloquially",
+      "answer": "JOE",
+      "direction": "down",
+      "row": 7,
+      "col": 2,
+      "length": 3,
+      "themed": false
+    }
+  ],
+  "wordCount": 34
+}
