@@ -1,0 +1,661 @@
+{
+  "date": "2026-12-17",
+  "width": 10,
+  "height": 10,
+  "grid": [
+    [
+      {
+        "solution": "S",
+        "number": 1
+      },
+      {
+        "solution": "P",
+        "number": 2
+      },
+      {
+        "solution": "A",
+        "number": 3
+      },
+      null,
+      null,
+      null,
+      {
+        "solution": "A",
+        "number": 4
+      },
+      {
+        "solution": "G",
+        "number": 5
+      },
+      {
+        "solution": "E",
+        "number": 6
+      },
+      {
+        "solution": "D",
+        "number": 7
+      }
+    ],
+    [
+      {
+        "solution": "A",
+        "number": 8
+      },
+      {
+        "solution": "L"
+      },
+      {
+        "solution": "I"
+      },
+      null,
+      {
+        "solution": "D",
+        "number": 9
+      },
+      {
+        "solution": "O",
+        "number": 10
+      },
+      {
+        "solution": "T"
+      },
+      {
+        "solution": "E"
+      },
+      {
+        "solution": "D"
+      },
+      {
+        "solution": "U"
+      }
+    ],
+    [
+      {
+        "solution": "I",
+        "number": 11
+      },
+      {
+        "solution": "A"
+      },
+      {
+        "solution": "M"
+      },
+      null,
+      {
+        "solution": "I",
+        "number": 12
+      },
+      {
+        "solution": "N"
+      },
+      {
+        "solution": "L"
+      },
+      {
+        "solution": "A"
+      },
+      {
+        "solution": "I"
+      },
+      {
+        "solution": "D"
+      }
+    ],
+    [
+      {
+        "solution": "L",
+        "number": 13
+      },
+      {
+        "solution": "T"
+      },
+      {
+        "solution": "E"
+      },
+      null,
+      {
+        "solution": "S",
+        "number": 14
+      },
+      {
+        "solution": "T"
+      },
+      {
+        "solution": "A"
+      },
+      {
+        "solution": "R"
+      },
+      {
+        "solution": "T"
+      },
+      null
+    ],
+    [
+      {
+        "solution": "S",
+        "number": 15
+      },
+      {
+        "solution": "E"
+      },
+      {
+        "solution": "D"
+      },
+      {
+        "solution": "A",
+        "number": 16
+      },
+      {
+        "solution": "R"
+      },
+      {
+        "solution": "I"
+      },
+      {
+        "solution": "S"
+      },
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      {
+        "solution": "C",
+        "number": 17
+      },
+      {
+        "solution": "A"
+      },
+      {
+        "solution": "P"
+      },
+      {
+        "solution": "I"
+      },
+      {
+        "solution": "S",
+        "number": 18
+      },
+      {
+        "solution": "C",
+        "number": 19
+      },
+      {
+        "solution": "E",
+        "number": 20
+      }
+    ],
+    [
+      null,
+      {
+        "solution": "S",
+        "number": 21
+      },
+      {
+        "solution": "H",
+        "number": 22
+      },
+      {
+        "solution": "E"
+      },
+      {
+        "solution": "E"
+      },
+      {
+        "solution": "T"
+      },
+      null,
+      {
+        "solution": "Z",
+        "number": 23
+      },
+      {
+        "solution": "E"
+      },
+      {
+        "solution": "D"
+      }
+    ],
+    [
+      {
+        "solution": "A",
+        "number": 24
+      },
+      {
+        "solution": "P"
+      },
+      {
+        "solution": "O"
+      },
+      {
+        "solution": "L"
+      },
+      {
+        "solution": "L"
+      },
+      {
+        "solution": "O"
+      },
+      null,
+      {
+        "solution": "E",
+        "number": 25
+      },
+      {
+        "solution": "L"
+      },
+      {
+        "solution": "M"
+      }
+    ],
+    [
+      {
+        "solution": "W",
+        "number": 26
+      },
+      {
+        "solution": "I"
+      },
+      {
+        "solution": "L"
+      },
+      {
+        "solution": "L"
+      },
+      {
+        "solution": "I"
+      },
+      {
+        "solution": "E"
+      },
+      null,
+      {
+        "solution": "L",
+        "number": 27
+      },
+      {
+        "solution": "E"
+      },
+      {
+        "solution": "D"
+      }
+    ],
+    [
+      {
+        "solution": "E",
+        "number": 28
+      },
+      {
+        "solution": "N"
+      },
+      {
+        "solution": "D"
+      },
+      {
+        "solution": "S"
+      },
+      null,
+      null,
+      null,
+      {
+        "solution": "L",
+        "number": 29
+      },
+      {
+        "solution": "B"
+      },
+      {
+        "solution": "J"
+      }
+    ]
+  ],
+  "across": [
+    {
+      "number": 1,
+      "clue": "Place to get pampered with a hot stone massage",
+      "answer": "SPA",
+      "direction": "across",
+      "row": 0,
+      "col": 0,
+      "length": 3,
+      "themed": false
+    },
+    {
+      "number": 4,
+      "clue": "Got better, like fine cheddar",
+      "answer": "AGED",
+      "direction": "across",
+      "row": 0,
+      "col": 6,
+      "length": 4,
+      "themed": false
+    },
+    {
+      "number": 8,
+      "clue": "Heavyweight champ who declared \"I am the greatest\"",
+      "answer": "ALI",
+      "direction": "across",
+      "row": 1,
+      "col": 0,
+      "length": 3,
+      "themed": false
+    },
+    {
+      "number": 9,
+      "clue": "Academic web address ending",
+      "answer": "DOTEDU",
+      "direction": "across",
+      "row": 1,
+      "col": 4,
+      "length": 6,
+      "themed": false
+    },
+    {
+      "number": 11,
+      "clue": "\"___ a Camera\" (Broadway play that inspired \"Cabaret\")",
+      "answer": "IAM",
+      "direction": "across",
+      "row": 2,
+      "col": 0,
+      "length": 3,
+      "themed": false
+    },
+    {
+      "number": 12,
+      "clue": "Set flush into a wooden surface",
+      "answer": "INLAID",
+      "direction": "across",
+      "row": 2,
+      "col": 4,
+      "length": 6,
+      "themed": false
+    },
+    {
+      "number": 13,
+      "clue": "Fast smartphone network indicator",
+      "answer": "LTE",
+      "direction": "across",
+      "row": 3,
+      "col": 0,
+      "length": 3,
+      "themed": false
+    },
+    {
+      "number": 14,
+      "clue": "Green light's command",
+      "answer": "START",
+      "direction": "across",
+      "row": 3,
+      "col": 4,
+      "length": 5,
+      "themed": false
+    },
+    {
+      "number": 15,
+      "clue": "David who wrote \"Me Talk Pretty One Day\"",
+      "answer": "SEDARIS",
+      "direction": "across",
+      "row": 4,
+      "col": 0,
+      "length": 7,
+      "themed": false
+    },
+    {
+      "number": 17,
+      "clue": "\"Got it?\", mob-movie style",
+      "answer": "CAPISCE",
+      "direction": "across",
+      "row": 5,
+      "col": 3,
+      "length": 7,
+      "themed": false
+    },
+    {
+      "number": 21,
+      "clue": "Bed covering, or a piece of paper",
+      "answer": "SHEET",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "length": 5,
+      "themed": false
+    },
+    {
+      "number": 23,
+      "clue": "Last letter for a Londoner",
+      "answer": "ZED",
+      "direction": "across",
+      "row": 6,
+      "col": 7,
+      "length": 3,
+      "themed": false
+    },
+    {
+      "number": 24,
+      "clue": "Historic theater in Harlem",
+      "answer": "APOLLO",
+      "direction": "across",
+      "row": 7,
+      "col": 0,
+      "length": 6,
+      "themed": false
+    },
+    {
+      "number": 25,
+      "clue": "Tree associated with Nightmare street",
+      "answer": "ELM",
+      "direction": "across",
+      "row": 7,
+      "col": 7,
+      "length": 3,
+      "themed": false
+    },
+    {
+      "number": 26,
+      "clue": "Baseball legend Mays, affectionately",
+      "answer": "WILLIE",
+      "direction": "across",
+      "row": 8,
+      "col": 0,
+      "length": 6,
+      "themed": false
+    },
+    {
+      "number": 27,
+      "clue": "Showed the way",
+      "answer": "LED",
+      "direction": "across",
+      "row": 8,
+      "col": 7,
+      "length": 3,
+      "themed": false
+    },
+    {
+      "number": 28,
+      "clue": "What loose ones need tying up",
+      "answer": "ENDS",
+      "direction": "across",
+      "row": 9,
+      "col": 0,
+      "length": 4,
+      "themed": false
+    },
+    {
+      "number": 29,
+      "clue": "President who signed the Voting Rights Act, casually",
+      "answer": "LBJ",
+      "direction": "across",
+      "row": 9,
+      "col": 7,
+      "length": 3,
+      "themed": false
+    }
+  ],
+  "down": [
+    {
+      "number": 1,
+      "clue": "Catamaran catchers for the wind",
+      "answer": "SAILS",
+      "direction": "down",
+      "row": 0,
+      "col": 0,
+      "length": 5,
+      "themed": false
+    },
+    {
+      "number": 2,
+      "clue": "Home home in baseball",
+      "answer": "PLATE",
+      "direction": "down",
+      "row": 0,
+      "col": 1,
+      "length": 5,
+      "themed": false
+    },
+    {
+      "number": 3,
+      "clue": "Pointed toward a target",
+      "answer": "AIMED",
+      "direction": "down",
+      "row": 0,
+      "col": 2,
+      "length": 5,
+      "themed": false
+    },
+    {
+      "number": 4,
+      "clue": "Ancient titan known for supporting the heavens, formally named in historical texts",
+      "answer": "ATLASI",
+      "direction": "down",
+      "row": 0,
+      "col": 6,
+      "length": 6,
+      "themed": false
+    },
+    {
+      "number": 5,
+      "clue": "Camping equipment, or a stick-shift setting",
+      "answer": "GEAR",
+      "direction": "down",
+      "row": 0,
+      "col": 7,
+      "length": 4,
+      "themed": false
+    },
+    {
+      "number": 6,
+      "clue": "Trim some typos",
+      "answer": "EDIT",
+      "direction": "down",
+      "row": 0,
+      "col": 8,
+      "length": 4,
+      "themed": false
+    },
+    {
+      "number": 7,
+      "clue": "Firecracker that just fizzes",
+      "answer": "DUD",
+      "direction": "down",
+      "row": 0,
+      "col": 9,
+      "length": 3,
+      "themed": false
+    },
+    {
+      "number": 9,
+      "clue": "Victorian prime minister Benjamin",
+      "answer": "DISRAELI",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "length": 8,
+      "themed": false
+    },
+    {
+      "number": 10,
+      "clue": "Sneaking around very quietly",
+      "answer": "ONTIPTOE",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "length": 8,
+      "themed": false
+    },
+    {
+      "number": 16,
+      "clue": "Small cylinder batteries used in small flashlights and remotes",
+      "answer": "ACELLS",
+      "direction": "down",
+      "row": 4,
+      "col": 3,
+      "length": 6,
+      "themed": false
+    },
+    {
+      "number": 18,
+      "clue": "George who conducted the Cleveland Orchestra for 24 years",
+      "answer": "SZELL",
+      "direction": "down",
+      "row": 5,
+      "col": 7,
+      "length": 5,
+      "themed": false
+    },
+    {
+      "number": 19,
+      "clue": "VIP seen on a red carpet",
+      "answer": "CELEB",
+      "direction": "down",
+      "row": 5,
+      "col": 8,
+      "length": 5,
+      "themed": false
+    },
+    {
+      "number": 20,
+      "clue": "Festival performer who spins track after track of electronic beats",
+      "answer": "EDMDJ",
+      "direction": "down",
+      "row": 5,
+      "col": 9,
+      "length": 5,
+      "themed": false
+    },
+    {
+      "number": 21,
+      "clue": "Twirl around, or a PR angle",
+      "answer": "SPIN",
+      "direction": "down",
+      "row": 6,
+      "col": 1,
+      "length": 4,
+      "themed": false
+    },
+    {
+      "number": 22,
+      "clue": "Elevator button pressed during a pause",
+      "answer": "HOLD",
+      "direction": "down",
+      "row": 6,
+      "col": 2,
+      "length": 4,
+      "themed": false
+    },
+    {
+      "number": 24,
+      "clue": "Jaw-dropping sense of wonder",
+      "answer": "AWE",
+      "direction": "down",
+      "row": 7,
+      "col": 0,
+      "length": 3,
+      "themed": false
+    }
+  ],
+  "wordCount": 34
+}
