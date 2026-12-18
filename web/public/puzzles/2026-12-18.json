@@ -1,0 +1,696 @@
+{
+  "date": "2026-12-18",
+  "width": 10,
+  "height": 10,
+  "grid": [
+    [
+      {
+        "solution": "L",
+        "number": 1
+      },
+      {
+        "solution": "P",
+        "number": 2
+      },
+      {
+        "solution": "S",
+        "number": 3
+      },
+      null,
+      {
+        "solution": "S",
+        "number": 4
+      },
+      {
+        "solution": "H",
+        "number": 5
+      },
+      {
+        "solution": "I",
+        "number": 6
+      },
+      {
+        "solution": "S",
+        "number": 7
+      },
+      {
+        "solution": "H",
+        "number": 8
+      },
+      {
+        "solution": "A",
+        "number": 9
+      }
+    ],
+    [
+      {
+        "solution": "A",
+        "number": 10
+      },
+      {
+        "solution": "L"
+      },
+      {
+        "solution": "A"
+      },
+      null,
+      {
+        "solution": "P",
+        "number": 11
+      },
+      {
+        "solution": "E"
+      },
+      {
+        "solution": "W"
+      },
+      {
+        "solution": "P"
+      },
+      {
+        "solution": "E"
+      },
+      {
+        "solution": "W"
+      }
+    ],
+    [
+      {
+        "solution": "L",
+        "number": 12
+      },
+      {
+        "solution": "A"
+      },
+      {
+        "solution": "Y"
+      },
+      null,
+      {
+        "solution": "E",
+        "number": 13
+      },
+      {
+        "solution": "L"
+      },
+      {
+        "solution": "A"
+      },
+      {
+        "solution": "Y"
+      },
+      {
+        "solution": "N"
+      },
+      {
+        "solution": "E"
+      }
+    ],
+    [
+      {
+        "solution": "A",
+        "number": 14
+      },
+      {
+        "solution": "Y"
+      },
+      {
+        "solution": "E"
+      },
+      {
+        "solution": "C",
+        "number": 15
+      },
+      {
+        "solution": "A"
+      },
+      {
+        "solution": "P"
+      },
+      {
+        "solution": "N"
+      },
+      null,
+      null,
+      null
+    ],
+    [
+      {
+        "solution": "L",
+        "number": 16
+      },
+      {
+        "solution": "O"
+      },
+      {
+        "solution": "S"
+      },
+      {
+        "solution": "E"
+      },
+      {
+        "solution": "R"
+      },
+      null,
+      {
+        "solution": "T",
+        "number": 17
+      },
+      {
+        "solution": "U",
+        "number": 18
+      },
+      {
+        "solution": "D",
+        "number": 19
+      },
+      {
+        "solution": "E",
+        "number": 20
+      }
+    ],
+    [
+      {
+        "solution": "A",
+        "number": 21
+      },
+      {
+        "solution": "N"
+      },
+      {
+        "solution": "T"
+      },
+      {
+        "solution": "S"
+      },
+      null,
+      {
+        "solution": "R",
+        "number": 22
+      },
+      {
+        "solution": "I"
+      },
+      {
+        "solution": "P"
+      },
+      {
+        "solution": "E"
+      },
+      {
+        "solution": "N"
+      }
+    ],
+    [
+      null,
+      null,
+      null,
+      {
+        "solution": "S",
+        "number": 23
+      },
+      {
+        "solution": "H",
+        "number": 24
+      },
+      {
+        "solution": "A"
+      },
+      {
+        "solution": "N"
+      },
+      {
+        "solution": "K"
+      },
+      {
+        "solution": "A"
+      },
+      {
+        "solution": "R"
+      }
+    ],
+    [
+      {
+        "solution": "W",
+        "number": 25
+      },
+      {
+        "solution": "R",
+        "number": 26
+      },
+      {
+        "solution": "A",
+        "number": 27
+      },
+      {
+        "solution": "P"
+      },
+      {
+        "solution": "I"
+      },
+      {
+        "solution": "N"
+      },
+      null,
+      {
+        "solution": "E",
+        "number": 28
+      },
+      {
+        "solution": "R"
+      },
+      {
+        "solution": "A"
+      }
+    ],
+    [
+      {
+        "solution": "H",
+        "number": 29
+      },
+      {
+        "solution": "O"
+      },
+      {
+        "solution": "L"
+      },
+      {
+        "solution": "I"
+      },
+      {
+        "solution": "N"
+      },
+      {
+        "solution": "G"
+      },
+      null,
+      {
+        "solution": "P",
+        "number": 30
+      },
+      {
+        "solution": "I"
+      },
+      {
+        "solution": "G"
+      }
+    ],
+    [
+      {
+        "solution": "O",
+        "number": 31
+      },
+      {
+        "solution": "D"
+      },
+      {
+        "solution": "E"
+      },
+      {
+        "solution": "T"
+      },
+      {
+        "solution": "T"
+      },
+      {
+        "solution": "E"
+      },
+      null,
+      {
+        "solution": "T",
+        "number": 32
+      },
+      {
+        "solution": "E"
+      },
+      {
+        "solution": "E"
+      }
+    ]
+  ],
+  "across": [
+    {
+      "number": 1,
+      "clue": "Vinyl records played at 33 RPM",
+      "answer": "LPS",
+      "direction": "across",
+      "row": 0,
+      "col": 0,
+      "length": 3,
+      "themed": false
+    },
+    {
+      "number": 4,
+      "clue": "Flavored tobacco smoked through a hookah",
+      "answer": "SHISHA",
+      "direction": "across",
+      "row": 0,
+      "col": 4,
+      "length": 6,
+      "themed": false
+    },
+    {
+      "number": 10,
+      "clue": "Menu words preceding \"carte\"",
+      "answer": "ALA",
+      "direction": "across",
+      "row": 1,
+      "col": 0,
+      "length": 3,
+      "themed": false
+    },
+    {
+      "number": 11,
+      "clue": "Playful sound of a pretend laser gun",
+      "answer": "PEWPEW",
+      "direction": "across",
+      "row": 1,
+      "col": 4,
+      "length": 6,
+      "themed": false
+    },
+    {
+      "number": 12,
+      "clue": "Put down gently",
+      "answer": "LAY",
+      "direction": "across",
+      "row": 2,
+      "col": 0,
+      "length": 3,
+      "themed": false
+    },
+    {
+      "number": 13,
+      "clue": "Comedian Boosler of stand-up fame",
+      "answer": "ELAYNE",
+      "direction": "across",
+      "row": 2,
+      "col": 4,
+      "length": 6,
+      "themed": false
+    },
+    {
+      "number": 14,
+      "clue": "Nautical agreement to the skipper",
+      "answer": "AYECAPN",
+      "direction": "across",
+      "row": 3,
+      "col": 0,
+      "length": 7,
+      "themed": false
+    },
+    {
+      "number": 16,
+      "clue": "Second-place finisher in a championship match",
+      "answer": "LOSER",
+      "direction": "across",
+      "row": 4,
+      "col": 0,
+      "length": 5,
+      "themed": false
+    },
+    {
+      "number": 17,
+      "clue": "Sassy attitude, informally",
+      "answer": "TUDE",
+      "direction": "across",
+      "row": 4,
+      "col": 6,
+      "length": 4,
+      "themed": false
+    },
+    {
+      "number": 21,
+      "clue": "Uninvited guests at a summer picnic",
+      "answer": "ANTS",
+      "direction": "across",
+      "row": 5,
+      "col": 0,
+      "length": 4,
+      "themed": false
+    },
+    {
+      "number": 22,
+      "clue": "Turn sweet and soft on the counter",
+      "answer": "RIPEN",
+      "direction": "across",
+      "row": 5,
+      "col": 5,
+      "length": 5,
+      "themed": false
+    },
+    {
+      "number": 23,
+      "clue": "Sitar maestro Ravi",
+      "answer": "SHANKAR",
+      "direction": "across",
+      "row": 6,
+      "col": 3,
+      "length": 7,
+      "themed": false
+    },
+    {
+      "number": 25,
+      "clue": "Enfold securely with paper or a blanket",
+      "answer": "WRAPIN",
+      "direction": "across",
+      "row": 7,
+      "col": 0,
+      "length": 6,
+      "themed": false
+    },
+    {
+      "number": 28,
+      "clue": "Significant period in history",
+      "answer": "ERA",
+      "direction": "across",
+      "row": 7,
+      "col": 7,
+      "length": 3,
+      "themed": false
+    },
+    {
+      "number": 29,
+      "clue": "Sinking a final putt on the green",
+      "answer": "HOLING",
+      "direction": "across",
+      "row": 8,
+      "col": 0,
+      "length": 6,
+      "themed": false
+    },
+    {
+      "number": 30,
+      "clue": "Barnyard resident known for oinking",
+      "answer": "PIG",
+      "direction": "across",
+      "row": 8,
+      "col": 7,
+      "length": 3,
+      "themed": false
+    },
+    {
+      "number": 31,
+      "clue": "Swan Princess in a famous Tchaikovsky ballet",
+      "answer": "ODETTE",
+      "direction": "across",
+      "row": 9,
+      "col": 0,
+      "length": 6,
+      "themed": false
+    },
+    {
+      "number": 32,
+      "clue": "Little peg placed before a drive",
+      "answer": "TEE",
+      "direction": "across",
+      "row": 9,
+      "col": 7,
+      "length": 3,
+      "themed": false
+    }
+  ],
+  "down": [
+    {
+      "number": 1,
+      "clue": "Syllables spoken while plugging one's ears",
+      "answer": "LALALA",
+      "direction": "down",
+      "row": 0,
+      "col": 0,
+      "length": 6,
+      "themed": false
+    },
+    {
+      "number": 2,
+      "clue": "\"Keep the music going!\"",
+      "answer": "PLAYON",
+      "direction": "down",
+      "row": 0,
+      "col": 1,
+      "length": 6,
+      "themed": false
+    },
+    {
+      "number": 3,
+      "clue": "Utterest, to Shakespeare",
+      "answer": "SAYEST",
+      "direction": "down",
+      "row": 0,
+      "col": 2,
+      "length": 6,
+      "themed": false
+    },
+    {
+      "number": 4,
+      "clue": "Single stem of asparagus",
+      "answer": "SPEAR",
+      "direction": "down",
+      "row": 0,
+      "col": 4,
+      "length": 5,
+      "themed": false
+    },
+    {
+      "number": 5,
+      "clue": "Shout from someone in a bind",
+      "answer": "HELP",
+      "direction": "down",
+      "row": 0,
+      "col": 5,
+      "length": 4,
+      "themed": false
+    },
+    {
+      "number": 6,
+      "clue": "\"Include me!\"",
+      "answer": "IWANTIN",
+      "direction": "down",
+      "row": 0,
+      "col": 6,
+      "length": 7,
+      "themed": false
+    },
+    {
+      "number": 7,
+      "clue": "Covert agent in a trench coat",
+      "answer": "SPY",
+      "direction": "down",
+      "row": 0,
+      "col": 7,
+      "length": 3,
+      "themed": false
+    },
+    {
+      "number": 8,
+      "clue": "Coop occupant that lays eggs",
+      "answer": "HEN",
+      "direction": "down",
+      "row": 0,
+      "col": 8,
+      "length": 3,
+      "themed": false
+    },
+    {
+      "number": 9,
+      "clue": "Reaction to a breathtaking sunrise, perhaps",
+      "answer": "AWE",
+      "direction": "down",
+      "row": 0,
+      "col": 9,
+      "length": 3,
+      "themed": false
+    },
+    {
+      "number": 15,
+      "clue": "Foul-smelling waste pool",
+      "answer": "CESSPIT",
+      "direction": "down",
+      "row": 3,
+      "col": 3,
+      "length": 7,
+      "themed": false
+    },
+    {
+      "number": 18,
+      "clue": "Maintained in good condition",
+      "answer": "UPKEPT",
+      "direction": "down",
+      "row": 4,
+      "col": 7,
+      "length": 6,
+      "themed": false
+    },
+    {
+      "number": 19,
+      "clue": "Affectionate term of address from a grandmother",
+      "answer": "DEARIE",
+      "direction": "down",
+      "row": 4,
+      "col": 8,
+      "length": 6,
+      "themed": false
+    },
+    {
+      "number": 20,
+      "clue": "Make furious",
+      "answer": "ENRAGE",
+      "direction": "down",
+      "row": 4,
+      "col": 9,
+      "length": 6,
+      "themed": false
+    },
+    {
+      "number": 22,
+      "clue": "Where the deer and the antelope play",
+      "answer": "RANGE",
+      "direction": "down",
+      "row": 5,
+      "col": 5,
+      "length": 5,
+      "themed": false
+    },
+    {
+      "number": 24,
+      "clue": "Subtle nudge toward the right answer",
+      "answer": "HINT",
+      "direction": "down",
+      "row": 6,
+      "col": 4,
+      "length": 4,
+      "themed": false
+    },
+    {
+      "number": 25,
+      "clue": "The \"W\" in a detective's basic questions",
+      "answer": "WHO",
+      "direction": "down",
+      "row": 7,
+      "col": 0,
+      "length": 3,
+      "themed": false
+    },
+    {
+      "number": 26,
+      "clue": "Fishing pole's partner",
+      "answer": "ROD",
+      "direction": "down",
+      "row": 7,
+      "col": 1,
+      "length": 3,
+      "themed": false
+    },
+    {
+      "number": 27,
+      "clue": "Draft order that is hoppy and cold",
+      "answer": "ALE",
+      "direction": "down",
+      "row": 7,
+      "col": 2,
+      "length": 3,
+      "themed": false
+    }
+  ],
+  "wordCount": 36
+}
