@@ -1,0 +1,684 @@
+{
+  "date": "2026-12-19",
+  "width": 10,
+  "height": 10,
+  "grid": [
+    [
+      {
+        "solution": "A",
+        "number": 1
+      },
+      {
+        "solution": "G",
+        "number": 2
+      },
+      {
+        "solution": "E",
+        "number": 3
+      },
+      {
+        "solution": "S",
+        "number": 4
+      },
+      null,
+      null,
+      {
+        "solution": "J",
+        "number": 5
+      },
+      {
+        "solution": "O",
+        "number": 6
+      },
+      {
+        "solution": "I",
+        "number": 7
+      },
+      {
+        "solution": "E",
+        "number": 8
+      }
+    ],
+    [
+      {
+        "solution": "L",
+        "number": 9
+      },
+      {
+        "solution": "A"
+      },
+      {
+        "solution": "T"
+      },
+      {
+        "solution": "E"
+      },
+      null,
+      {
+        "solution": "E",
+        "number": 10
+      },
+      {
+        "solution": "A"
+      },
+      {
+        "solution": "R"
+      },
+      {
+        "solution": "L"
+      },
+      {
+        "solution": "Y"
+      }
+    ],
+    [
+      {
+        "solution": "P",
+        "number": 11
+      },
+      {
+        "solution": "L"
+      },
+      {
+        "solution": "E"
+      },
+      {
+        "solution": "X"
+      },
+      null,
+      {
+        "solution": "A",
+        "number": 12
+      },
+      {
+        "solution": "W"
+      },
+      {
+        "solution": "A"
+      },
+      {
+        "solution": "K"
+      },
+      {
+        "solution": "E"
+      }
+    ],
+    [
+      {
+        "solution": "S",
+        "number": 13
+      },
+      {
+        "solution": "E"
+      },
+      {
+        "solution": "X"
+      },
+      {
+        "solution": "P"
+      },
+      {
+        "solution": "O",
+        "number": 14
+      },
+      {
+        "solution": "S"
+      },
+      null,
+      {
+        "solution": "L",
+        "number": 15
+      },
+      {
+        "solution": "S"
+      },
+      {
+        "solution": "D"
+      }
+    ],
+    [
+      null,
+      {
+        "solution": "S",
+        "number": 16
+      },
+      {
+        "solution": "T"
+      },
+      {
+        "solution": "O"
+      },
+      {
+        "solution": "N"
+      },
+      {
+        "solution": "Y"
+      },
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      {
+        "solution": "E",
+        "number": 17
+      },
+      {
+        "solution": "A"
+      },
+      {
+        "solution": "S",
+        "number": 18
+      },
+      {
+        "solution": "E",
+        "number": 19
+      },
+      {
+        "solution": "L",
+        "number": 20
+      },
+      null
+    ],
+    [
+      {
+        "solution": "A",
+        "number": 21
+      },
+      {
+        "solution": "H",
+        "number": 22
+      },
+      {
+        "solution": "A",
+        "number": 23
+      },
+      null,
+      {
+        "solution": "A",
+        "number": 24
+      },
+      {
+        "solution": "S"
+      },
+      {
+        "solution": "H"
+      },
+      {
+        "solution": "A"
+      },
+      {
+        "solution": "M"
+      },
+      {
+        "solution": "E",
+        "number": 25
+      }
+    ],
+    [
+      {
+        "solution": "D",
+        "number": 26
+      },
+      {
+        "solution": "E"
+      },
+      {
+        "solution": "B"
+      },
+      {
+        "solution": "T",
+        "number": 27
+      },
+      {
+        "solution": "S"
+      },
+      null,
+      {
+        "solution": "A",
+        "number": 28
+      },
+      {
+        "solution": "G"
+      },
+      {
+        "solution": "F"
+      },
+      {
+        "solution": "A"
+      }
+    ],
+    [
+      {
+        "solution": "D",
+        "number": 29
+      },
+      {
+        "solution": "E"
+      },
+      {
+        "solution": "L"
+      },
+      {
+        "solution": "A"
+      },
+      {
+        "solution": "Y"
+      },
+      null,
+      {
+        "solution": "R",
+        "number": 30
+      },
+      {
+        "solution": "E"
+      },
+      {
+        "solution": "A"
+      },
+      {
+        "solution": "R"
+      }
+    ],
+    [
+      {
+        "solution": "S",
+        "number": 31
+      },
+      {
+        "solution": "L"
+      },
+      {
+        "solution": "E"
+      },
+      {
+        "solution": "D"
+      },
+      null,
+      null,
+      {
+        "solution": "I",
+        "number": 32
+      },
+      {
+        "solution": "R"
+      },
+      {
+        "solution": "O"
+      },
+      {
+        "solution": "N"
+      }
+    ]
+  ],
+  "across": [
+    {
+      "number": 1,
+      "clue": "What birthday candles measure",
+      "answer": "AGES",
+      "direction": "across",
+      "row": 0,
+      "col": 0,
+      "length": 4,
+      "themed": false
+    },
+    {
+      "number": 5,
+      "clue": "___ de vivre (zest for life)",
+      "answer": "JOIE",
+      "direction": "across",
+      "row": 0,
+      "col": 6,
+      "length": 4,
+      "themed": false
+    },
+    {
+      "number": 9,
+      "clue": "Running behind schedule",
+      "answer": "LATE",
+      "direction": "across",
+      "row": 1,
+      "col": 0,
+      "length": 4,
+      "themed": false
+    },
+    {
+      "number": 10,
+      "clue": "Before the expected hour",
+      "answer": "EARLY",
+      "direction": "across",
+      "row": 1,
+      "col": 5,
+      "length": 5,
+      "themed": false
+    },
+    {
+      "number": 11,
+      "clue": "Cine- attachment",
+      "answer": "PLEX",
+      "direction": "across",
+      "row": 2,
+      "col": 0,
+      "length": 4,
+      "themed": false
+    },
+    {
+      "number": 12,
+      "clue": "No longer in dreamland",
+      "answer": "AWAKE",
+      "direction": "across",
+      "row": 2,
+      "col": 5,
+      "length": 5,
+      "themed": false
+    },
+    {
+      "number": 13,
+      "clue": "Scandalous journalism pieces, informally",
+      "answer": "SEXPOS",
+      "direction": "across",
+      "row": 3,
+      "col": 0,
+      "length": 6,
+      "themed": false
+    },
+    {
+      "number": 15,
+      "clue": "Counterculture acid",
+      "answer": "LSD",
+      "direction": "across",
+      "row": 3,
+      "col": 7,
+      "length": 3,
+      "themed": false
+    },
+    {
+      "number": 16,
+      "clue": "Unfeeling, as a glare",
+      "answer": "STONY",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "length": 5,
+      "themed": false
+    },
+    {
+      "number": 17,
+      "clue": "Canvas stand",
+      "answer": "EASEL",
+      "direction": "across",
+      "row": 5,
+      "col": 4,
+      "length": 5,
+      "themed": false
+    },
+    {
+      "number": 21,
+      "clue": "Lightbulb moment sound",
+      "answer": "AHA",
+      "direction": "across",
+      "row": 6,
+      "col": 0,
+      "length": 3,
+      "themed": false
+    },
+    {
+      "number": 24,
+      "clue": "\"What ___!\" (\"Too bad!\")",
+      "answer": "ASHAME",
+      "direction": "across",
+      "row": 6,
+      "col": 4,
+      "length": 6,
+      "themed": false
+    },
+    {
+      "number": 26,
+      "clue": "Red ink entries",
+      "answer": "DEBTS",
+      "direction": "across",
+      "row": 7,
+      "col": 0,
+      "length": 5,
+      "themed": false
+    },
+    {
+      "number": 28,
+      "clue": "Classic German film photography brand",
+      "answer": "AGFA",
+      "direction": "across",
+      "row": 7,
+      "col": 6,
+      "length": 4,
+      "themed": false
+    },
+    {
+      "number": 29,
+      "clue": "Flight board bummer",
+      "answer": "DELAY",
+      "direction": "across",
+      "row": 8,
+      "col": 0,
+      "length": 5,
+      "themed": false
+    },
+    {
+      "number": 30,
+      "clue": "Back end of a bus",
+      "answer": "REAR",
+      "direction": "across",
+      "row": 8,
+      "col": 6,
+      "length": 4,
+      "themed": false
+    },
+    {
+      "number": 31,
+      "clue": "Snowy hill glider",
+      "answer": "SLED",
+      "direction": "across",
+      "row": 9,
+      "col": 0,
+      "length": 4,
+      "themed": false
+    },
+    {
+      "number": 32,
+      "clue": "Flatten out wrinkles",
+      "answer": "IRON",
+      "direction": "across",
+      "row": 9,
+      "col": 6,
+      "length": 4,
+      "themed": false
+    }
+  ],
+  "down": [
+    {
+      "number": 1,
+      "clue": "High peaks for Swiss skiers",
+      "answer": "ALPS",
+      "direction": "down",
+      "row": 0,
+      "col": 0,
+      "length": 4,
+      "themed": false
+    },
+    {
+      "number": 2,
+      "clue": "Blustery coastal winds",
+      "answer": "GALES",
+      "direction": "down",
+      "row": 0,
+      "col": 1,
+      "length": 5,
+      "themed": false
+    },
+    {
+      "number": 3,
+      "clue": "Digital reading material",
+      "answer": "ETEXT",
+      "direction": "down",
+      "row": 0,
+      "col": 2,
+      "length": 5,
+      "themed": false
+    },
+    {
+      "number": 4,
+      "clue": "Adult lifestyle convention, for short",
+      "answer": "SEXPO",
+      "direction": "down",
+      "row": 0,
+      "col": 3,
+      "length": 5,
+      "themed": false
+    },
+    {
+      "number": 5,
+      "clue": "Bony structure that holds your teeth",
+      "answer": "JAW",
+      "direction": "down",
+      "row": 0,
+      "col": 6,
+      "length": 3,
+      "themed": false
+    },
+    {
+      "number": 6,
+      "clue": "Spoken rather than written",
+      "answer": "ORAL",
+      "direction": "down",
+      "row": 0,
+      "col": 7,
+      "length": 4,
+      "themed": false
+    },
+    {
+      "number": 7,
+      "clue": "Varieties or sorts",
+      "answer": "ILKS",
+      "direction": "down",
+      "row": 0,
+      "col": 8,
+      "length": 4,
+      "themed": false
+    },
+    {
+      "number": 8,
+      "clue": "Gazed at suspiciously",
+      "answer": "EYED",
+      "direction": "down",
+      "row": 0,
+      "col": 9,
+      "length": 4,
+      "themed": false
+    },
+    {
+      "number": 10,
+      "clue": "___ pie (simple)",
+      "answer": "EASYAS",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "length": 6,
+      "themed": false
+    },
+    {
+      "number": 14,
+      "clue": "How breakfast eggs might be fried",
+      "answer": "ONEASY",
+      "direction": "down",
+      "row": 3,
+      "col": 4,
+      "length": 6,
+      "themed": false
+    },
+    {
+      "number": 18,
+      "clue": "Ventriloquist Lewis who created Lamb Chop",
+      "answer": "SHARI",
+      "direction": "down",
+      "row": 5,
+      "col": 6,
+      "length": 5,
+      "themed": false
+    },
+    {
+      "number": 19,
+      "clue": "Chomping at the bit",
+      "answer": "EAGER",
+      "direction": "down",
+      "row": 5,
+      "col": 7,
+      "length": 5,
+      "themed": false
+    },
+    {
+      "number": 20,
+      "clue": "\"Party Rock Anthem\" musical duo",
+      "answer": "LMFAO",
+      "direction": "down",
+      "row": 5,
+      "col": 8,
+      "length": 5,
+      "themed": false
+    },
+    {
+      "number": 21,
+      "clue": "Throws into the mix",
+      "answer": "ADDS",
+      "direction": "down",
+      "row": 6,
+      "col": 0,
+      "length": 4,
+      "themed": false
+    },
+    {
+      "number": 22,
+      "clue": "Loafing area for a puppy?",
+      "answer": "HEEL",
+      "direction": "down",
+      "row": 6,
+      "col": 1,
+      "length": 4,
+      "themed": false
+    },
+    {
+      "number": 23,
+      "clue": "Up to the task",
+      "answer": "ABLE",
+      "direction": "down",
+      "row": 6,
+      "col": 2,
+      "length": 4,
+      "themed": false
+    },
+    {
+      "number": 25,
+      "clue": "Bring home the bacon",
+      "answer": "EARN",
+      "direction": "down",
+      "row": 6,
+      "col": 9,
+      "length": 4,
+      "themed": false
+    },
+    {
+      "number": 27,
+      "clue": "Just a smidge",
+      "answer": "TAD",
+      "direction": "down",
+      "row": 7,
+      "col": 3,
+      "length": 3,
+      "themed": false
+    }
+  ],
+  "wordCount": 36
+}
