@@ -1,0 +1,715 @@
+{
+  "date": "2026-12-20",
+  "width": 10,
+  "height": 10,
+  "grid": [
+    [
+      {
+        "solution": "A",
+        "number": 1
+      },
+      {
+        "solution": "D",
+        "number": 2
+      },
+      {
+        "solution": "A",
+        "number": 3
+      },
+      {
+        "solution": "B",
+        "number": 4
+      },
+      {
+        "solution": "O",
+        "number": 5
+      },
+      null,
+      {
+        "solution": "D",
+        "number": 6
+      },
+      {
+        "solution": "A",
+        "number": 7
+      },
+      {
+        "solution": "T",
+        "number": 8
+      },
+      {
+        "solution": "A",
+        "number": 9
+      }
+    ],
+    [
+      {
+        "solution": "D",
+        "number": 10
+      },
+      {
+        "solution": "O"
+      },
+      {
+        "solution": "Y"
+      },
+      {
+        "solution": "E"
+      },
+      {
+        "solution": "N"
+      },
+      null,
+      {
+        "solution": "I",
+        "number": 11
+      },
+      {
+        "solution": "T"
+      },
+      {
+        "solution": "E"
+      },
+      {
+        "solution": "M"
+      }
+    ],
+    [
+      {
+        "solution": "S",
+        "number": 12
+      },
+      {
+        "solution": "M"
+      },
+      {
+        "solution": "E"
+      },
+      {
+        "solution": "L"
+      },
+      {
+        "solution": "T"
+      },
+      null,
+      {
+        "solution": "F",
+        "number": 13
+      },
+      {
+        "solution": "L"
+      },
+      {
+        "solution": "A"
+      },
+      {
+        "solution": "P"
+      }
+    ],
+    [
+      null,
+      null,
+      null,
+      {
+        "solution": "L",
+        "number": 14
+      },
+      {
+        "solution": "O"
+      },
+      {
+        "solution": "L",
+        "number": 15
+      },
+      null,
+      {
+        "solution": "A",
+        "number": 16
+      },
+      {
+        "solution": "R"
+      },
+      {
+        "solution": "E"
+      }
+    ],
+    [
+      {
+        "solution": "C",
+        "number": 17
+      },
+      {
+        "solution": "A",
+        "number": 18
+      },
+      {
+        "solution": "T",
+        "number": 19
+      },
+      {
+        "solution": "S"
+      },
+      {
+        "solution": "P"
+      },
+      {
+        "solution": "A"
+      },
+      null,
+      {
+        "solution": "S",
+        "number": 20
+      },
+      {
+        "solution": "I"
+      },
+      {
+        "solution": "R"
+      }
+    ],
+    [
+      {
+        "solution": "A",
+        "number": 21
+      },
+      {
+        "solution": "S"
+      },
+      {
+        "solution": "H"
+      },
+      null,
+      {
+        "solution": "I",
+        "number": 22
+      },
+      {
+        "solution": "M"
+      },
+      {
+        "solution": "F",
+        "number": 23
+      },
+      {
+        "solution": "I"
+      },
+      {
+        "solution": "N"
+      },
+      {
+        "solution": "E"
+      }
+    ],
+    [
+      {
+        "solution": "T",
+        "number": 24
+      },
+      {
+        "solution": "H"
+      },
+      {
+        "solution": "E"
+      },
+      null,
+      {
+        "solution": "C",
+        "number": 25
+      },
+      {
+        "solution": "O"
+      },
+      {
+        "solution": "W"
+      },
+      null,
+      null,
+      null
+    ],
+    [
+      {
+        "solution": "P",
+        "number": 26
+      },
+      {
+        "solution": "O"
+      },
+      {
+        "solution": "E"
+      },
+      {
+        "solution": "T",
+        "number": 27
+      },
+      null,
+      {
+        "solution": "T",
+        "number": 28
+      },
+      {
+        "solution": "O"
+      },
+      {
+        "solution": "P",
+        "number": 29
+      },
+      {
+        "solution": "A",
+        "number": 30
+      },
+      {
+        "solution": "Z",
+        "number": 31
+      }
+    ],
+    [
+      {
+        "solution": "A",
+        "number": 32
+      },
+      {
+        "solution": "K"
+      },
+      {
+        "solution": "A"
+      },
+      {
+        "solution": "I"
+      },
+      null,
+      {
+        "solution": "T",
+        "number": 33
+      },
+      {
+        "solution": "R"
+      },
+      {
+        "solution": "A"
+      },
+      {
+        "solution": "C"
+      },
+      {
+        "solution": "E"
+      }
+    ],
+    [
+      {
+        "solution": "W",
+        "number": 34
+      },
+      {
+        "solution": "A"
+      },
+      {
+        "solution": "R"
+      },
+      {
+        "solution": "M"
+      },
+      null,
+      {
+        "solution": "A",
+        "number": 35
+      },
+      {
+        "solution": "D"
+      },
+      {
+        "solution": "D"
+      },
+      {
+        "solution": "E"
+      },
+      {
+        "solution": "D"
+      }
+    ]
+  ],
+  "across": [
+    {
+      "number": 1,
+      "clue": "Savory seasoning mix used in Latin cuisine",
+      "answer": "ADABO",
+      "direction": "across",
+      "row": 0,
+      "col": 0,
+      "length": 5,
+      "themed": false
+    },
+    {
+      "number": 6,
+      "clue": "Starfleet officer with a neural net, or plain raw info",
+      "answer": "DATA",
+      "direction": "across",
+      "row": 0,
+      "col": 6,
+      "length": 4,
+      "themed": false
+    },
+    {
+      "number": 10,
+      "clue": "Senior member of a group",
+      "answer": "DOYEN",
+      "direction": "across",
+      "row": 1,
+      "col": 0,
+      "length": 5,
+      "themed": false
+    },
+    {
+      "number": 11,
+      "clue": "Gossip column duo",
+      "answer": "ITEM",
+      "direction": "across",
+      "row": 1,
+      "col": 6,
+      "length": 4,
+      "themed": false
+    },
+    {
+      "number": 12,
+      "clue": "Extract metal from ore",
+      "answer": "SMELT",
+      "direction": "across",
+      "row": 2,
+      "col": 0,
+      "length": 5,
+      "themed": false
+    },
+    {
+      "number": 13,
+      "clue": "Bird wing motion or a sudden public fuss",
+      "answer": "FLAP",
+      "direction": "across",
+      "row": 2,
+      "col": 6,
+      "length": 4,
+      "themed": false
+    },
+    {
+      "number": 14,
+      "clue": "Chuckle via text message",
+      "answer": "LOL",
+      "direction": "across",
+      "row": 3,
+      "col": 3,
+      "length": 3,
+      "themed": false
+    },
+    {
+      "number": 16,
+      "clue": "\"You ___ what you eat\"",
+      "answer": "ARE",
+      "direction": "across",
+      "row": 3,
+      "col": 7,
+      "length": 3,
+      "themed": false
+    },
+    {
+      "number": 17,
+      "clue": "Luxury retreat for pampered felines",
+      "answer": "CATSPA",
+      "direction": "across",
+      "row": 4,
+      "col": 0,
+      "length": 6,
+      "themed": false
+    },
+    {
+      "number": 20,
+      "clue": "Title of respect for a knight",
+      "answer": "SIR",
+      "direction": "across",
+      "row": 4,
+      "col": 7,
+      "length": 3,
+      "themed": false
+    },
+    {
+      "number": 21,
+      "clue": "Campfire leftover",
+      "answer": "ASH",
+      "direction": "across",
+      "row": 5,
+      "col": 0,
+      "length": 3,
+      "themed": false
+    },
+    {
+      "number": 22,
+      "clue": "\"No need to worry about me\"",
+      "answer": "IMFINE",
+      "direction": "across",
+      "row": 5,
+      "col": 4,
+      "length": 6,
+      "themed": false
+    },
+    {
+      "number": 24,
+      "clue": "Most common word in the English language",
+      "answer": "THE",
+      "direction": "across",
+      "row": 6,
+      "col": 0,
+      "length": 3,
+      "themed": false
+    },
+    {
+      "number": 25,
+      "clue": "Pasture painter's favorite subject",
+      "answer": "COW",
+      "direction": "across",
+      "row": 6,
+      "col": 4,
+      "length": 3,
+      "themed": false
+    },
+    {
+      "number": 26,
+      "clue": "Wordsmith who works in stanzas",
+      "answer": "POET",
+      "direction": "across",
+      "row": 7,
+      "col": 0,
+      "length": 4,
+      "themed": false
+    },
+    {
+      "number": 28,
+      "clue": "November birthstone named after a mythical island",
+      "answer": "TOPAZ",
+      "direction": "across",
+      "row": 7,
+      "col": 5,
+      "length": 5,
+      "themed": false
+    },
+    {
+      "number": 32,
+      "clue": "Japanese audio equipment brand",
+      "answer": "AKAI",
+      "direction": "across",
+      "row": 8,
+      "col": 0,
+      "length": 4,
+      "themed": false
+    },
+    {
+      "number": 33,
+      "clue": "Outline carefully, or just a tiny speck",
+      "answer": "TRACE",
+      "direction": "across",
+      "row": 8,
+      "col": 5,
+      "length": 5,
+      "themed": false
+    },
+    {
+      "number": 34,
+      "clue": "Like fresh cookies right out of the oven",
+      "answer": "WARM",
+      "direction": "across",
+      "row": 9,
+      "col": 0,
+      "length": 4,
+      "themed": false
+    },
+    {
+      "number": 35,
+      "clue": "Tossed into the mix",
+      "answer": "ADDED",
+      "direction": "across",
+      "row": 9,
+      "col": 5,
+      "length": 5,
+      "themed": false
+    }
+  ],
+  "down": [
+    {
+      "number": 1,
+      "clue": "Break time on network TV",
+      "answer": "ADS",
+      "direction": "down",
+      "row": 0,
+      "col": 0,
+      "length": 3,
+      "themed": false
+    },
+    {
+      "number": 2,
+      "clue": "Fast & Furious protagonist Toretto, to friends",
+      "answer": "DOM",
+      "direction": "down",
+      "row": 0,
+      "col": 1,
+      "length": 3,
+      "themed": false
+    },
+    {
+      "number": 3,
+      "clue": "Nautical thumbs-up",
+      "answer": "AYE",
+      "direction": "down",
+      "row": 0,
+      "col": 2,
+      "length": 3,
+      "themed": false
+    },
+    {
+      "number": 4,
+      "clue": "Ringers atop a church tower",
+      "answer": "BELLS",
+      "direction": "down",
+      "row": 0,
+      "col": 3,
+      "length": 5,
+      "themed": false
+    },
+    {
+      "number": 5,
+      "clue": "Sticking strictly to the subject at hand",
+      "answer": "ONTOPIC",
+      "direction": "down",
+      "row": 0,
+      "col": 4,
+      "length": 7,
+      "themed": false
+    },
+    {
+      "number": 6,
+      "clue": "Vowel-less contrast, for short",
+      "answer": "DIF",
+      "direction": "down",
+      "row": 0,
+      "col": 6,
+      "length": 3,
+      "themed": false
+    },
+    {
+      "number": 7,
+      "clue": "Debut volume of a classic map collection",
+      "answer": "ATLASI",
+      "direction": "down",
+      "row": 0,
+      "col": 7,
+      "length": 6,
+      "themed": false
+    },
+    {
+      "number": 8,
+      "clue": "Attack a meal with intense enthusiasm",
+      "answer": "TEARIN",
+      "direction": "down",
+      "row": 0,
+      "col": 8,
+      "length": 6,
+      "themed": false
+    },
+    {
+      "number": 9,
+      "clue": "Standard unit of electric current",
+      "answer": "AMPERE",
+      "direction": "down",
+      "row": 0,
+      "col": 9,
+      "length": 6,
+      "themed": false
+    },
+    {
+      "number": 15,
+      "clue": "\"Raging Bull\" boxer Jake",
+      "answer": "LAMOTTA",
+      "direction": "down",
+      "row": 3,
+      "col": 5,
+      "length": 7,
+      "themed": false
+    },
+    {
+      "number": 17,
+      "clue": "Dupe used by someone else to do dirty work",
+      "answer": "CATPAW",
+      "direction": "down",
+      "row": 4,
+      "col": 0,
+      "length": 6,
+      "themed": false
+    },
+    {
+      "number": 18,
+      "clue": "Mauryan emperor who embraced Buddhism",
+      "answer": "ASHOKA",
+      "direction": "down",
+      "row": 4,
+      "col": 1,
+      "length": 6,
+      "themed": false
+    },
+    {
+      "number": 19,
+      "clue": "Van Gogh famously severed part of his left one",
+      "answer": "THEEAR",
+      "direction": "down",
+      "row": 4,
+      "col": 2,
+      "length": 6,
+      "themed": false
+    },
+    {
+      "number": 23,
+      "clue": "Bleeped-out taboo utterance",
+      "answer": "FWORD",
+      "direction": "down",
+      "row": 5,
+      "col": 6,
+      "length": 5,
+      "themed": false
+    },
+    {
+      "number": 27,
+      "clue": "Director Burton of dark fantasy films",
+      "answer": "TIM",
+      "direction": "down",
+      "row": 7,
+      "col": 3,
+      "length": 3,
+      "themed": false
+    },
+    {
+      "number": 29,
+      "clue": "Where a bachelor might crash",
+      "answer": "PAD",
+      "direction": "down",
+      "row": 7,
+      "col": 7,
+      "length": 3,
+      "themed": false
+    },
+    {
+      "number": 30,
+      "clue": "Serve that leaves a receiver stranded",
+      "answer": "ACE",
+      "direction": "down",
+      "row": 7,
+      "col": 8,
+      "length": 3,
+      "themed": false
+    },
+    {
+      "number": 31,
+      "clue": "Last letter for a Londoner",
+      "answer": "ZED",
+      "direction": "down",
+      "row": 7,
+      "col": 9,
+      "length": 3,
+      "themed": false
+    }
+  ],
+  "wordCount": 38
+}
