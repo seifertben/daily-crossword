@@ -1,0 +1,662 @@
+{
+  "date": "2026-12-26",
+  "width": 10,
+  "height": 10,
+  "grid": [
+    [
+      {
+        "solution": "L",
+        "number": 1
+      },
+      {
+        "solution": "C",
+        "number": 2
+      },
+      {
+        "solution": "D",
+        "number": 3
+      },
+      null,
+      {
+        "solution": "I",
+        "number": 4
+      },
+      {
+        "solution": "D",
+        "number": 5
+      },
+      {
+        "solution": "O",
+        "number": 6
+      },
+      null,
+      null,
+      null
+    ],
+    [
+      {
+        "solution": "A",
+        "number": 7
+      },
+      {
+        "solution": "L"
+      },
+      {
+        "solution": "E"
+      },
+      null,
+      {
+        "solution": "S",
+        "number": 8
+      },
+      {
+        "solution": "O"
+      },
+      {
+        "solution": "N"
+      },
+      {
+        "solution": "T",
+        "number": 9
+      },
+      {
+        "solution": "A",
+        "number": 10
+      },
+      {
+        "solution": "G",
+        "number": 11
+      }
+    ],
+    [
+      {
+        "solution": "M",
+        "number": 12
+      },
+      {
+        "solution": "A"
+      },
+      {
+        "solution": "E"
+      },
+      null,
+      {
+        "solution": "S",
+        "number": 13
+      },
+      {
+        "solution": "H"
+      },
+      {
+        "solution": "E"
+      },
+      {
+        "solution": "R"
+      },
+      {
+        "solution": "R"
+      },
+      {
+        "solution": "I"
+      }
+    ],
+    [
+      {
+        "solution": "E",
+        "number": 14
+      },
+      {
+        "solution": "S"
+      },
+      {
+        "solution": "P"
+      },
+      {
+        "solution": "N",
+        "number": 15
+      },
+      {
+        "solution": "U"
+      },
+      null,
+      {
+        "solution": "W",
+        "number": 16
+      },
+      {
+        "solution": "A"
+      },
+      {
+        "solution": "I"
+      },
+      {
+        "solution": "F"
+      }
+    ],
+    [
+      null,
+      {
+        "solution": "S",
+        "number": 17
+      },
+      {
+        "solution": "H"
+      },
+      {
+        "solution": "O"
+      },
+      {
+        "solution": "E"
+      },
+      null,
+      {
+        "solution": "O",
+        "number": 18
+      },
+      {
+        "solution": "D"
+      },
+      {
+        "solution": "S"
+      },
+      null
+    ],
+    [
+      null,
+      {
+        "solution": "M",
+        "number": 19
+      },
+      {
+        "solution": "O"
+      },
+      {
+        "solution": "P"
+      },
+      null,
+      {
+        "solution": "P",
+        "number": 20
+      },
+      {
+        "solution": "O"
+      },
+      {
+        "solution": "E"
+      },
+      {
+        "solution": "T"
+      },
+      null
+    ],
+    [
+      {
+        "solution": "H",
+        "number": 21
+      },
+      {
+        "solution": "A"
+      },
+      {
+        "solution": "U"
+      },
+      {
+        "solution": "L"
+      },
+      null,
+      {
+        "solution": "O",
+        "number": 22
+      },
+      {
+        "solution": "D"
+      },
+      {
+        "solution": "S"
+      },
+      {
+        "solution": "O"
+      },
+      {
+        "solution": "N",
+        "number": 23
+      }
+    ],
+    [
+      {
+        "solution": "I",
+        "number": 24
+      },
+      {
+        "solution": "T"
+      },
+      {
+        "solution": "S"
+      },
+      {
+        "solution": "A"
+      },
+      {
+        "solution": "M",
+        "number": 25
+      },
+      {
+        "solution": "E"
+      },
+      null,
+      {
+        "solution": "I",
+        "number": 26
+      },
+      {
+        "solution": "T"
+      },
+      {
+        "solution": "S"
+      }
+    ],
+    [
+      {
+        "solution": "S",
+        "number": 27
+      },
+      {
+        "solution": "E"
+      },
+      {
+        "solution": "E"
+      },
+      {
+        "solution": "N"
+      },
+      {
+        "solution": "A"
+      },
+      {
+        "solution": "T"
+      },
+      null,
+      {
+        "solution": "E",
+        "number": 28
+      },
+      {
+        "solution": "L"
+      },
+      {
+        "solution": "F"
+      }
+    ],
+    [
+      null,
+      null,
+      null,
+      {
+        "solution": "S",
+        "number": 29
+      },
+      {
+        "solution": "O"
+      },
+      {
+        "solution": "S"
+      },
+      null,
+      {
+        "solution": "S",
+        "number": 30
+      },
+      {
+        "solution": "E"
+      },
+      {
+        "solution": "W"
+      }
+    ]
+  ],
+  "across": [
+    {
+      "number": 1,
+      "clue": "Flat-screen technology found in digital watches",
+      "answer": "LCD",
+      "direction": "across",
+      "row": 0,
+      "col": 0,
+      "length": 3,
+      "themed": false
+    },
+    {
+      "number": 4,
+      "clue": "Vow made while looking eye to eye",
+      "answer": "IDO",
+      "direction": "across",
+      "row": 0,
+      "col": 4,
+      "length": 3,
+      "themed": false
+    },
+    {
+      "number": 7,
+      "clue": "Pub pint brewed with top-fermenting yeast",
+      "answer": "ALE",
+      "direction": "across",
+      "row": 1,
+      "col": 0,
+      "length": 3,
+      "themed": false
+    },
+    {
+      "number": 8,
+      "clue": "Susan who wrote \"On Photography\"",
+      "answer": "SONTAG",
+      "direction": "across",
+      "row": 1,
+      "col": 4,
+      "length": 6,
+      "themed": false
+    },
+    {
+      "number": 12,
+      "clue": "Actress West who advised to \"come up and see me sometime\"",
+      "answer": "MAE",
+      "direction": "across",
+      "row": 2,
+      "col": 0,
+      "length": 3,
+      "themed": false
+    },
+    {
+      "number": 13,
+      "clue": "TV host Shepherd",
+      "answer": "SHERRI",
+      "direction": "across",
+      "row": 2,
+      "col": 4,
+      "length": 6,
+      "themed": false
+    },
+    {
+      "number": 14,
+      "clue": "Channel for college sports fans",
+      "answer": "ESPNU",
+      "direction": "across",
+      "row": 3,
+      "col": 0,
+      "length": 5,
+      "themed": false
+    },
+    {
+      "number": 16,
+      "clue": "Urchin-like stray",
+      "answer": "WAIF",
+      "direction": "across",
+      "row": 3,
+      "col": 6,
+      "length": 4,
+      "themed": false
+    },
+    {
+      "number": 17,
+      "clue": "Loafer or sneaker",
+      "answer": "SHOE",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "length": 4,
+      "themed": false
+    },
+    {
+      "number": 18,
+      "clue": "Takes too much at once, briefly",
+      "answer": "ODS",
+      "direction": "across",
+      "row": 4,
+      "col": 6,
+      "length": 3,
+      "themed": false
+    },
+    {
+      "number": 19,
+      "clue": "Unruly head of hair, or a floor cleaner",
+      "answer": "MOP",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "length": 3,
+      "themed": false
+    },
+    {
+      "number": 20,
+      "clue": "Rilke or Frost",
+      "answer": "POET",
+      "direction": "across",
+      "row": 5,
+      "col": 5,
+      "length": 4,
+      "themed": false
+    },
+    {
+      "number": 21,
+      "clue": "Loot from a successful shopping spree",
+      "answer": "HAUL",
+      "direction": "across",
+      "row": 6,
+      "col": 0,
+      "length": 4,
+      "themed": false
+    },
+    {
+      "number": 22,
+      "clue": "Heavy favorite",
+      "answer": "ODSON",
+      "direction": "across",
+      "row": 6,
+      "col": 5,
+      "length": 5,
+      "themed": false
+    },
+    {
+      "number": 24,
+      "clue": "Catchphrase spoken with a famous Italian accent in video games",
+      "answer": "ITSAME",
+      "direction": "across",
+      "row": 7,
+      "col": 0,
+      "length": 6,
+      "themed": false
+    },
+    {
+      "number": 26,
+      "clue": "\"___ now or never!\"",
+      "answer": "ITS",
+      "direction": "across",
+      "row": 7,
+      "col": 7,
+      "length": 3,
+      "themed": false
+    },
+    {
+      "number": 27,
+      "clue": "Observed in a particular location",
+      "answer": "SEENAT",
+      "direction": "across",
+      "row": 8,
+      "col": 0,
+      "length": 6,
+      "themed": false
+    },
+    {
+      "number": 28,
+      "clue": "Pointy-eared toy maker",
+      "answer": "ELF",
+      "direction": "across",
+      "row": 8,
+      "col": 7,
+      "length": 3,
+      "themed": false
+    },
+    {
+      "number": 29,
+      "clue": "Distress call sent from an island",
+      "answer": "SOS",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "length": 3,
+      "themed": false
+    },
+    {
+      "number": 30,
+      "clue": "Work with a needle and thread",
+      "answer": "SEW",
+      "direction": "across",
+      "row": 9,
+      "col": 7,
+      "length": 3,
+      "themed": false
+    }
+  ],
+  "down": [
+    {
+      "number": 1,
+      "clue": "Metallic fabric used in glitzy costumes",
+      "answer": "LAME",
+      "direction": "down",
+      "row": 0,
+      "col": 0,
+      "length": 4,
+      "themed": false
+    },
+    {
+      "number": 2,
+      "clue": "Peer in a lecture hall",
+      "answer": "CLASSMATE",
+      "direction": "down",
+      "row": 0,
+      "col": 1,
+      "length": 9,
+      "themed": false
+    },
+    {
+      "number": 3,
+      "clue": "Subgenre of electronic dance music with a soulful groove",
+      "answer": "DEEPHOUSE",
+      "direction": "down",
+      "row": 0,
+      "col": 2,
+      "length": 9,
+      "themed": false
+    },
+    {
+      "number": 4,
+      "clue": "Magazine edition",
+      "answer": "ISSUE",
+      "direction": "down",
+      "row": 0,
+      "col": 4,
+      "length": 5,
+      "themed": false
+    },
+    {
+      "number": 5,
+      "clue": "Homer's head-slapping cry",
+      "answer": "DOH",
+      "direction": "down",
+      "row": 0,
+      "col": 5,
+      "length": 3,
+      "themed": false
+    },
+    {
+      "number": 6,
+      "clue": "Driver in a golf bag",
+      "answer": "ONEWOOD",
+      "direction": "down",
+      "row": 0,
+      "col": 6,
+      "length": 7,
+      "themed": false
+    },
+    {
+      "number": 9,
+      "clue": "Playground swap deal",
+      "answer": "TRADESIES",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "length": 9,
+      "themed": false
+    },
+    {
+      "number": 10,
+      "clue": "Student of Plato",
+      "answer": "ARISTOTLE",
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "length": 9,
+      "themed": false
+    },
+    {
+      "number": 11,
+      "clue": "Looped animation on a feed",
+      "answer": "GIF",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "length": 3,
+      "themed": false
+    },
+    {
+      "number": 15,
+      "clue": "\"My weekend is totally wide open\"",
+      "answer": "NOPLANS",
+      "direction": "down",
+      "row": 3,
+      "col": 3,
+      "length": 7,
+      "themed": false
+    },
+    {
+      "number": 20,
+      "clue": "Writers of rhymes",
+      "answer": "POETS",
+      "direction": "down",
+      "row": 5,
+      "col": 5,
+      "length": 5,
+      "themed": false
+    },
+    {
+      "number": 21,
+      "clue": "Towel label paired with \"hers\"",
+      "answer": "HIS",
+      "direction": "down",
+      "row": 6,
+      "col": 0,
+      "length": 3,
+      "themed": false
+    },
+    {
+      "number": 23,
+      "clue": "Warning on a spicy link",
+      "answer": "NSFW",
+      "direction": "down",
+      "row": 6,
+      "col": 9,
+      "length": 4,
+      "themed": false
+    },
+    {
+      "number": 25,
+      "clue": "Little Red Book chairman",
+      "answer": "MAO",
+      "direction": "down",
+      "row": 7,
+      "col": 4,
+      "length": 3,
+      "themed": false
+    }
+  ],
+  "wordCount": 34
+}
